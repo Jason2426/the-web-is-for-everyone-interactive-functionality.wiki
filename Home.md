@@ -11,3 +11,4 @@
 ***
 
 # [Bronnen 🔗 ](https://github.com/Jason2426/the-web-is-for-everyone-interactive-functionality/wiki/Bronnen-%F0%9F%94%97)
+> Handige bronnen voor deze sprint 🏃‍♂️ 
