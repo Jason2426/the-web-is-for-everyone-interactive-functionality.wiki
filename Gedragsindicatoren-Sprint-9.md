@@ -7,3 +7,5 @@
 2.4.3 : Code strategie om websites te ontwerpen en bouwen die het altijd doen
 
 2.1.3 : Code / Design-review testen van website met verschillende browsers 
+
+2.1.2 Reflecteren op de leertaken en midterm voorbereiden
