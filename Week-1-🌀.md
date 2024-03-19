@@ -1,4 +1,4 @@
-# Analyse fase 1 🌀 
+# Analyseer fase 1 🌀 
 Met iedereen die als opdrachtgever RedPers had zijn we gaan zitten om het project bord te vullen met de gegeven userstories van de opdrachtgever en daar hebben we bij iedere userstory een korte beschrijving en voorbeelden toegevoegd. Daarnaast hebben we de 3 belangrijkste userstories in de 'In Progress' kolom geplaatst om daaraan te gaan werken de komende sprint. Bekijk hier het project board : [RedPers projectboard](https://github.com/orgs/fdnd-agency/projects/28/views/1) 🗞️ 
 
 Dit is de huisstijl die we aan het einde van sprint 8 pas hebben meegekregen : [Red Pers huisstijl](https://github.com/Jason2426/the-web-is-for-everyone-interactive-functionality/files/14649363/Red.Pers.huisstijl.maart.2024_v2.pdf)
@@ -15,3 +15,5 @@ Een van de zelf bedachte en gekozen userstories voor de POST opdracht van deze s
 Na het schetsen met Justus heb ik een wireflow schets gemaakt van de gekozen userstory interactie, vrij simpel. Bekijk de schets hier : [Wireflow schets](https://github.com/Jason2426/the-web-is-for-everyone-interactive-functionality/wiki/Ontwerpen-%F0%9F%8E%A8#wireflow-userstory-interactie-schets-%EF%B8%8F)
 
 # Bouw fase 1 🌀 
+
+### Analyseer fase 2
