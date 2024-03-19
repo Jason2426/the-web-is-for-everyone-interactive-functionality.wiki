@@ -20,5 +20,4 @@ Na het schetsen heb ik alles in een To Do List genoteerd zodat ik een goed overz
 <img width="1061" alt="Screenshot 2024-03-19 at 21 12 37" src="https://github.com/Jason2426/the-web-is-for-everyone-interactive-functionality/assets/143999883/a52575fc-5c53-41d0-845d-36db83417d14">
 
 # Bouw fase 1 🌀 
-
-Herstructureren HTML want is niet overzichtelijk voor mijn gevoel
+Ik merkte aan de HTML dat ik dit veel beter en overzichtelijker voor mijzelf kon schrijven en hier ben ik dus mee begonnen. 
