@@ -15,5 +15,8 @@ Een van de zelf bedachte en gekozen userstories voor de POST opdracht van deze s
 Na het schetsen met Justus heb ik een wireflow schets gemaakt van de gekozen userstory interactie, vrij simpel. Bekijk de schets hier : [Wireflow schets](https://github.com/Jason2426/the-web-is-for-everyone-interactive-functionality/wiki/Ontwerpen-%F0%9F%8E%A8#wireflow-userstory-interactie-schets-%EF%B8%8F)
 
 # Analyseer fase 2 🌀 
+Na het schetsen heb ik alles in een To Do List genoteerd zodat ik een goed overzicht had van wat ik moet gaan bouwen. Zie hieronder de To Do List die ik heb gemaakt. Simpel en duidelijk genoeg voor mezelf.
+
+<img width="1061" alt="Screenshot 2024-03-19 at 21 12 37" src="https://github.com/Jason2426/the-web-is-for-everyone-interactive-functionality/assets/143999883/a52575fc-5c53-41d0-845d-36db83417d14">
 
 # Bouw fase 1 🌀 
