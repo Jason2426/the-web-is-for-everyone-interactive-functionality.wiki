@@ -8,6 +8,8 @@ Dit is de huisstijl die we aan het einde van sprint 8 pas hebben meegekregen : [
 
 # Ontwerp fase 1 🌀 
 Een van de zelf bedachte en gekozen userstories voor de POST opdracht van deze sprint is "Als gebruiker wil ik een artikel link kunnen kopieren en kunnen zien hoevaak deze link is gekopieerd". We zijn met onze projectcoach Justus gelijk gaan schetsen en brainstormen voor ideeen zodat we dit uiteindelijk op een goede manier kunnen realiseren. Zie hieronder de schets die we hebben gemaakt met Justus.
+
+> Wireflow schets voor gekozen userstory : als gebruiker wil ik de link van een artikel gemakkelijk kunnen kopieren zodat ik deze kan delen met vrienden of familie. 
 ![image](https://github.com/Jason2426/the-web-is-for-everyone-interactive-functionality/assets/143999883/cb522e01-697e-4639-89c5-44b84a55769a)
 
-Na het schetsen met Justus heb ik een wireflow schets gemaakt van de gekozen userstory interactie, vrij simpel. Bekijk de schets hier : []()
+Na het schetsen met Justus heb ik een wireflow schets gemaakt van de gekozen userstory interactie, vrij simpel. Bekijk de schets hier : [Wireflow schets](https://github.com/Jason2426/the-web-is-for-everyone-interactive-functionality/wiki/Ontwerpen-%F0%9F%8E%A8#wireflow-userstory-interactie-schets-%EF%B8%8F)
