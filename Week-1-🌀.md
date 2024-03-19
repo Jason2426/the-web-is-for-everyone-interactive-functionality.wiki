@@ -1,6 +1,9 @@
 # Analyse fase 1 🌀 
 Met iedereen die als opdrachtgever RedPers had zijn we gaan zitten om het project bord te vullen met de gegeven userstories van de opdrachtgever en daar hebben we bij iedere userstory een korte beschrijving en voorbeelden toegevoegd. Daarnaast hebben we de 3 belangrijkste userstories in de 'In Progress' kolom geplaatst om daaraan te gaan werken de komende sprint. Bekijk hier het project board : [RedPers projectboard](https://github.com/orgs/fdnd-agency/projects/28/views/1) 🗞️ 
 
+Dit is de huisstijl die we aan het einde van sprint 8 pas hebben meegekregen : [Red Pers huisstijl](https://github.com/Jason2426/the-web-is-for-everyone-interactive-functionality/files/14649363/Red.Pers.huisstijl.maart.2024_v2.pdf)
+
+
 ***
 
 # Ontwerp fase 1 🌀 
