@@ -4,6 +4,7 @@ Hier staan alle ontwerpen, wireflows, sitemaps, breakdownschetsen en figma desig
 
 ![image](https://github.com/Jason2426/the-web-is-for-everyone-interactive-functionality/assets/143999883/cb522e01-697e-4639-89c5-44b84a55769a)
 
+***
 
 ## Wireflow userstory interactie schets
 ![5FB12543-09A5-4021-9180-2F6E6F215B97_4_5005_c](https://github.com/Jason2426/the-web-is-for-everyone-interactive-functionality/assets/143999883/909c8043-d8e1-4f30-8702-bfe0c319b19a)
