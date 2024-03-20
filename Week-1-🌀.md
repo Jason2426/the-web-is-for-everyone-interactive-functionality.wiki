@@ -111,3 +111,5 @@ To Do List aangepast :
 - Add Progressive scroll bar, scroll driven animation that sticks to the top for detailpage /
 
 # Bouw fase 3 🌀 
+
+link button werkend maken justus hulp!
