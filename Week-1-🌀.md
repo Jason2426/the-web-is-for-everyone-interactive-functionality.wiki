@@ -20,7 +20,7 @@ Na het schetsen heb ik alles in een To Do List genoteerd zodat ik een goed overz
 <img width="1061" alt="Screenshot 2024-03-19 at 21 12 37" src="https://github.com/Jason2426/the-web-is-for-everyone-interactive-functionality/assets/143999883/a52575fc-5c53-41d0-845d-36db83417d14">
 
 # Bouw fase 1 🌀 
-Ik merkte aan de HTML dat ik dit veel beter en overzichtelijker voor mezelf kon schrijven en hier ben ik dus mee begonnen. Dit was tevens de eerste taak in mijn to do list. Daarnaast heb ik ook alvast de button voor de userstory interactie toegevoegd in de HTML. Zie hieronder mijn geherstructureerde HTML. 
+Ik merkte aan de HTML en CSS dat ik dit veel beter en overzichtelijker voor mezelf kon schrijven en hier ben ik dus mee begonnen. Dit was tevens de eerste taak in mijn to do list. Daarnaast heb ik ook alvast de button voor de userstory interactie toegevoegd in de HTML. Zie hieronder mijn geherstructureerde HTML. 
 
 ```html 
 <main>
@@ -83,5 +83,13 @@ Link naar Figma : [RedPers Figma Interaction States ⁉️ ](https://www.figma.c
 
 # Bouw fase 2 🌀 
 
-Responsive maken en link button werkend maken
+Na het herstructureren van mijn HTML & CSS ben ik de responsiveness van de site opnieuw gaan maken maar dit keer aan de hand van [CSS clamp](https://developer.mozilla.org/en-US/docs/Web/CSS/clamp) in combinatie met media queries. Ik heb uiteindelijk maar een paar media queries en daarin styling hoeven toe te voegen wat super nice is. Zie een voorbeeld hieronder waar ik CSS clamp gebruik voor de titel van het artikel. 
 
+``` css 
+h2 {
+    text-align: center;
+    font-size: clamp(2em, 4rem, 3vw);
+    padding-inline: calc(2% + .5em);
+}
+
+```
