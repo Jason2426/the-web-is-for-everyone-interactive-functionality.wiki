@@ -102,7 +102,7 @@ Tijdens het bouwen heb ik altijd de browser en inspector ook tegelijkertijd open
 
 To Do List aangepast : 
 
-- Add form with post method to button make function for button that copies the current URL its on to the clipboard with POST method.
+- Add form including POST method with a button in it that copies the current URL its on to the clipboard.
 
 - If the button in the form works completely and is tested add a hover state and a succes state ( current text change to Link copied with a check icon before or after the text.)
  
