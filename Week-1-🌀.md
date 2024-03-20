@@ -98,7 +98,7 @@ h2 {
 
 Tijdens het bouwen heb ik altijd de browser en inspector ook tegelijkertijd open staan en pas ik steeds styling aan om te zien of het naar mijn mening goed staat. Tijdens het responsive maken van de site ben ik dus altijd een beetje onbewust aan het testen. 
 
-## Analyseer fase 2 🌀 
+# Analyseer fase 3 🌀 
 
 To Do List aangepast : 
 
@@ -110,4 +110,4 @@ To Do List aangepast :
 
 - Add Progressive scroll bar, scroll driven animation that sticks to the top for detailpage /
 
-## Bouw fase 3 🌀 
+# Bouw fase 3 🌀 
