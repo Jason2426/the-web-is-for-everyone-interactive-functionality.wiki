@@ -8,10 +8,10 @@ Handige bronnen voor dit project.
 ## [CSS Clamp() 📱 ](https://developer.mozilla.org/en-US/docs/Web/CSS/clamp)
 > Voor responsivness
 
-## [:focus state](https://developer.mozilla.org/en-US/docs/Web/CSS/:focus)
+## [:Focus state](https://developer.mozilla.org/en-US/docs/Web/CSS/:focus)
 > Voor keyboard users
 
-## [-webkit-line-clamp ](https://developer.mozilla.org/en-US/docs/Web/CSS/-webkit-line-clamp)
+## [-Webkit-line-clamp ](https://developer.mozilla.org/en-US/docs/Web/CSS/-webkit-line-clamp)
 > Lange teksten inkorten en ... aan het einde plaatsen
 
 # Others ⭕ 
