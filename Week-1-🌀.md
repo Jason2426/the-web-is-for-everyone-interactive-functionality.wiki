@@ -73,3 +73,12 @@ Ik merkte aan de HTML dat ik dit veel beter en overzichtelijker voor mezelf kon 
                 </section>
             </main>
 ```
+# Ontwerp fase 2 🌀 
+
+Opdracht maak een wireflow met alle mogelijke states. Zie hieronder het design voor alle mogelijke states, gemaakt in Figma. 
+
+<img width="801" alt="Screenshot 2024-03-20 at 10 30 57" src="https://github.com/Jason2426/the-web-is-for-everyone-interactive-functionality/assets/143999883/645a34d4-1b2f-4976-b968-44bd0660f0df">
+
+Link naar Figma : [RedPers Figma Interaction States](https://www.figma.com/file/dUhae1ymmo9Kc4cQLDyBlu/REDPERS?type=design&node-id=0%3A1&mode=design&t=CpC2jm7cmlHzoiT3-1)
+
+
