@@ -75,7 +75,7 @@ Ik merkte aan de HTML dat ik dit veel beter en overzichtelijker voor mezelf kon 
 ```
 # Ontwerp fase 2 🌀 
 
-Opdracht maak een wireflow met alle mogelijke states. Zie hieronder het design voor alle mogelijke states, gemaakt in Figma. 
+Opdracht maak een wireflow met alle mogelijke states. Zie hieronder het design voor alle mogelijke states, gemaakt in Figma. Ik heb alles zo simpel en duidelijk mogelijk proberen te houden voor de eindgebruiker. 
 
 <img width="801" alt="Screenshot 2024-03-20 at 10 30 57" src="https://github.com/Jason2426/the-web-is-for-everyone-interactive-functionality/assets/143999883/645a34d4-1b2f-4976-b968-44bd0660f0df">
 
