@@ -97,3 +97,18 @@ h2 {
 ## Test fase 1 🌀 
 
 Tijdens het bouwen heb ik altijd de browser en inspector ook tegelijkertijd open staan en pas ik steeds styling aan om te zien of het naar mijn mening goed staat. Tijdens het responsive maken van de site ben ik dus altijd een beetje onbewust aan het testen. 
+
+## Analyseer fase 2 🌀 
+To Do List aangepast : 
+
+To do list : 
+
+- Add form with post method to button make function for button that copies the current URL its on to the clipboard and then changes with post method.
+
+- If the button in the form works add a hover state and a succes state ( current text change to Link copied with a check icon before or after the text.)
+ 
+- Fix mobile styling for homepage : html, layout, font sizes and font family
+
+- Add Progressive scroll bar, scroll driven animation that sticks to the top for detailpage /
+
+## Bouw fase 3 🌀 
