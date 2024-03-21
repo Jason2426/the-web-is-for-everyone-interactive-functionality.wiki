@@ -226,4 +226,4 @@ document.addEventListener("DOMContentLoaded", function() {
 
 ```
 
-## Analyseer fase 
+## Analyseer fase 4 🌀 
