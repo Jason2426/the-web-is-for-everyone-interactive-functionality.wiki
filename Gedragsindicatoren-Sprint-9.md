@@ -4,22 +4,24 @@
 
 Mogelijke bewijslast :  Userstory interactie schets met Justus / Wireflow alle mogelijke states van interactie schets
 
-2.1.3 : Testen welke CSS features in een browser worden ondersteund
+**2.1.3 : Testen welke CSS features in een browser worden ondersteund**
 
 Mogelijke bewijslast :
 
-2.4.3 : Code strategie om websites te ontwerpen en bouwen die het altijd doen 
+**2.4.3 : Code strategie om websites te ontwerpen en bouwen die het altijd doen**
 
 Mogelijke bewijslast :
 
-2.1.3 : Code / Design-review testen van website met verschillende browsers 
+**2.1.3 : Code / Design-review testen van website met verschillende browsers**
 
 Mogelijke bewijslast :
 
-2.1.2 :  Reflecteren op de leertaken en midterm voorbereiden 
+**2.1.2 :  Reflecteren op de leertaken en midterm voorbereiden**
 
 Mogelijke bewijslast :
 
-2.3.2 : Ontwerpkeuzes, ideeen en producten begrijpelijk overbrengen 
+**2.3.2 : Ontwerpkeuzes, ideeen en producten begrijpelijk overbrengen**
 
 Mogelijke bewijslast :
+
+***
