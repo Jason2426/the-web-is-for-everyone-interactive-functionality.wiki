@@ -112,4 +112,4 @@ To Do List aangepast :
 
 # Bouw fase 3 🌀 
 
-link button werkend maken justus hulp!
+Voorbeeld POST/PATCH van Justus : [Link](https://github.com/ju5tu5/the-web-is-for-everyone-interactive-functionality)
