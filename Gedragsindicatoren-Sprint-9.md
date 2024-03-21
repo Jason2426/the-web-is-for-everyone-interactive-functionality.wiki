@@ -10,6 +10,6 @@
 
 2.1.3 : Code / Design-review testen van website met verschillende browsers - 
 
-2.1.2 Reflecteren op de leertaken en midterm voorbereiden - 
+2.1.2 :  Reflecteren op de leertaken en midterm voorbereiden - 
 
-2.3.2
+2.3.2 : Ontwerpkeuzes, ideeen en producten begrijpelijk overbrengen - 
