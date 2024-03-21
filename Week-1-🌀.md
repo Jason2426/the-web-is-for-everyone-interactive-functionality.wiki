@@ -114,7 +114,7 @@ To Do List aangepast :
 
 Voorbeeld POST/PATCH van Justus : [Link](https://github.com/ju5tu5/the-web-is-for-everyone-interactive-functionality)
 
-De HTML voor de link kopieer knop
+Zie hieronder de HTML voor de link button en klik op deze [link]() voor de Javascript code van de button
 ``` html
                     <section class="rest_information">
                         <div class="link_button_section">
