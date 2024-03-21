@@ -14,10 +14,14 @@ Een van de zelf bedachte en gekozen userstories voor de POST opdracht van deze s
 
 Na het schetsen met Justus heb ik een wireflow schets gemaakt van de gekozen userstory interactie, vrij simpel. Bekijk de schets hier : [Wireflow schets](https://github.com/Jason2426/the-web-is-for-everyone-interactive-functionality/wiki/Ontwerpen-%F0%9F%8E%A8#wireflow-userstory-interactie-schets-%EF%B8%8F)
 
+***
+
 # Analyseer fase 2 🌀 
 Na het schetsen heb ik alles in een To Do List genoteerd zodat ik een goed overzicht had van wat ik moet gaan bouwen. Zie hieronder de To Do List die ik heb gemaakt. Simpel en duidelijk genoeg voor mezelf.
 
 <img width="1061" alt="Screenshot 2024-03-19 at 21 12 37" src="https://github.com/Jason2426/the-web-is-for-everyone-interactive-functionality/assets/143999883/a52575fc-5c53-41d0-845d-36db83417d14">
+
+***
 
 # Bouw fase 1 🌀 
 Ik merkte aan de HTML en CSS dat ik dit veel beter en overzichtelijker voor mezelf kon schrijven en hier ben ik dus mee begonnen. Dit was tevens de eerste taak in mijn to do list. Daarnaast heb ik ook alvast de button voor de userstory interactie toegevoegd in de HTML. Zie hieronder mijn geherstructureerde HTML. 
@@ -73,6 +77,9 @@ Ik merkte aan de HTML en CSS dat ik dit veel beter en overzichtelijker voor meze
                 </section>
             </main>
 ```
+
+***
+
 # Ontwerp fase 2 🌀 
 
 Opdracht maak een wireflow met alle mogelijke states. Zie hieronder het design voor alle mogelijke states, gemaakt in Figma. Ik heb alles zo simpel en duidelijk mogelijk proberen te houden. 
@@ -80,6 +87,8 @@ Opdracht maak een wireflow met alle mogelijke states. Zie hieronder het design v
 <img width="801" alt="Screenshot 2024-03-20 at 10 30 57" src="https://github.com/Jason2426/the-web-is-for-everyone-interactive-functionality/assets/143999883/645a34d4-1b2f-4976-b968-44bd0660f0df">
 
 Link naar Figma : [RedPers Figma Interaction States ⁉️ ](https://www.figma.com/file/dUhae1ymmo9Kc4cQLDyBlu/REDPERS?type=design&node-id=0%3A1&mode=design&t=CpC2jm7cmlHzoiT3-1)
+
+***
 
 # Bouw fase 2 🌀 
 
@@ -94,9 +103,13 @@ h2 {
 
 ```
 
+***
+
 ## Test fase 1 🌀 
 
 Tijdens het bouwen heb ik altijd de browser en inspector ook tegelijkertijd open staan en pas ik steeds styling aan om te zien of het naar mijn mening goed staat. Tijdens het responsive maken van de site ben ik dus altijd een beetje onbewust aan het testen. 
+
+***
 
 # Analyseer fase 3 🌀 
 
@@ -109,6 +122,8 @@ To Do List aangepast :
 - Fix mobile and desktop styling for homepage : html, layout and font sizes
 
 - Add Progressive scroll bar, scroll driven animation that sticks to the top for detailpage /
+
+***
 
 # Bouw fase 3 🌀 
 
