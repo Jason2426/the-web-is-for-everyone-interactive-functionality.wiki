@@ -139,3 +139,77 @@ De HTML voor de link kopieer knop
                     </section>
 ```
 
+Naast het maken van de button om de link te kopieren van het artikel heb ik ook de een hamburger menu gemaakt voor mobiel en kleinere schermen zoals tablets. Voor de hamburger menu heb ik geen speciaal ontwerp gemaakt ik heb tijdens het bouwen bepaald wat ik mooi vond staan aan de hand van de huisstijl van RedPers. Ik heb het menu bijna zonder hulp van bronnen kunnen maken zie hieronder HTML en JS code voor het menu.
+
+``` html
+
+<svg class="menu_icon" width="35px" height="35px" viewBox="0 0 24 24" fill="none"
+        xmlns="http://www.w3.org/2000/svg">
+        <path d="M20 7L4 7" stroke="#1C274C" stroke-width="1.5" stroke-linecap="round" />
+        <path d="M20 12L4 12" stroke="#1C274C" stroke-width="1.5" stroke-linecap="round" />
+        <path d="M20 17L4 17" stroke="#1C274C" stroke-width="1.5" stroke-linecap="round" />
+    </svg>
+
+    <section class="burger_menu_window">
+
+        <svg class="close_icon" width="7%" height="7%" viewBox="-0.5 0 25 25" fill="none"
+            xmlns="http://www.w3.org/2000/svg" stroke="#000000">
+            <g id="SVGRepo_bgCarrier" stroke-width="0" />
+            <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round" />
+            <g id="SVGRepo_iconCarrier">
+                <path d="M3 21.32L21 3.32001" stroke="#0a0a0a" stroke-width="1.5" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                <path d="M3 3.32001L21 21.32" stroke="#0a0a0a" stroke-width="1.5" stroke-linecap="round"
+                    stroke-linejoin="round" />
+            </g>
+        </svg>
+
+        <ul class="different_pages">
+            <li><a href="#"></a>VOORPAGINA</li>
+            <li><a href="#"></a>BINNELAND</li>
+            <li><a href="#"></a>BUITENLAND</li>
+            <li><a href="#"></a>COLUMNS</li>
+            <li><a href="#"></a>ECONOMIE</li>
+            <li><a href="#"></a>KUNST & MEDIA</li>
+            <li><a href="#"></a>PODCASTS</li>
+            <li><a href="#"></a>POLITIEK</li>
+            <li><a href="#"></a>WETENSCHAP</li>
+        </ul>
+        <ul class="other_pages">
+            <li><a href="#"></a>Colofon</li>
+            <li><a href="#"></a>Contact</li>
+            <li><a href="#"></a>Doneren</li>
+            <li><a href="#"></a>Meedoen</li>
+            <li><a href="#"></a>Over Ons</li>
+        </ul>
+    </section>
+```
+
+```js 
+
+document.addEventListener("DOMContentLoaded", function() {
+    var menuIcon = document.querySelector('.menu_icon');
+    var burgerMenu = document.querySelector('.burger_menu_window');
+    var closeIcon = document.querySelector('.close_icon');
+
+    menuIcon.addEventListener('click', function() {
+        // Change translate position of menu icon
+        menuIcon.style.transform = 'translateX(-200%)';
+        // Show burger menu
+        burgerMenu.style.transform = 'translateX(0)';
+        // Hide menu icon
+        menuIcon.hidden = true;
+    });
+
+    closeIcon.addEventListener('click', function() {
+        // Change translate position of menu icon back to default
+        menuIcon.style.transform = 'translateX(0)';
+        // Hide burger menu
+        burgerMenu.style.transform = 'translateX(-200%)';
+        // Show menu icon
+        menuIcon.hidden = false;
+    });
+});
+
+```
+
