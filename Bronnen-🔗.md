@@ -14,5 +14,8 @@
 ## [:Focus state](https://developer.mozilla.org/en-US/docs/Web/CSS/:focus)
 > Voor keyboard users
 
+## [Browserstack](https://www.browserstack.com/)
+> Testen van je site op andere browsersyuuhhh
+
 # Others ⭕ 
 
