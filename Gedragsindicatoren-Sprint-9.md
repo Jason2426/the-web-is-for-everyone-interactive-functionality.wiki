@@ -1,5 +1,3 @@
-## Lijst met gedragsindicatoren voor sprint 9
-
 2.1.2 / 2.1.3 / 2.3.2 / 2.4.2 / 2.4.3
 
 **2.4.2 : Ontwerp schetsen user generated content**
