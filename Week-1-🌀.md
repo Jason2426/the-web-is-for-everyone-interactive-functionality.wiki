@@ -103,8 +103,6 @@ h2 {
 
 ```
 
-***
-
 ## Test fase 1 🌀 
 
 Tijdens het bouwen heb ik altijd de browser en inspector ook tegelijkertijd open staan en pas ik steeds styling aan om te zien of het naar mijn mening goed staat. Tijdens het responsive maken van de site ben ik dus altijd een beetje onbewust aan het testen. 
@@ -227,4 +225,4 @@ document.addEventListener("DOMContentLoaded", function() {
 });
 
 ```
-
+## Ontwerp fase 3 
