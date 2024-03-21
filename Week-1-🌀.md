@@ -225,4 +225,5 @@ document.addEventListener("DOMContentLoaded", function() {
 });
 
 ```
-## Ontwerp fase 3 
+
+## Analyseer fase 
