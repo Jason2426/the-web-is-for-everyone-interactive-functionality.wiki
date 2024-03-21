@@ -184,7 +184,7 @@ Naast het maken van de button om de link te kopieren van het artikel heb ik ook 
         </ul>
     </section>
 ```
-
+> De JS code
 ```js 
 
 document.addEventListener("DOMContentLoaded", function() {
