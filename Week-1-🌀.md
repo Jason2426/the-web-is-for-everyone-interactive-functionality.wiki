@@ -227,5 +227,5 @@ document.addEventListener("DOMContentLoaded", function() {
 ```
 
 ## Analyseer fase 4 🌀 
-Na het bouwen merkte ik dat er nog een aantal dingen gefixt moesten worden onder andere in het hamburger menu, de svgs zijn klikbaar maar het gebruik van buttons is beter voor de toegankelijkheid dit zal ik nog ff moeten fixen met styling. Ook de functie voor het kopieren van de link is nog niet optimaal en zal makkelijker en beter kunnen. Voor mijn gevoel moet er nog veel gedaan worden en is het handig om alles weer ff op een overzichtelijk rijtje te zetten. 
+Na het bouwen merkte ik dat er nog een aantal dingen gefixt moesten worden onder andere in het hamburger menu, de svgs zijn klikbaar maar het gebruik van buttons is beter voor de toegankelijkheid dit zal ik nog ff moeten fixen met styling. Ook de functie voor het kopieren van de link is nog niet optimaal en zal makkelijker en beter kunnen. Voor mijn gevoel moet er nog veel gedaan worden en is het handig om alles weer ff op een overzichtelijk rijtje te zetten.
 
