@@ -2,7 +2,7 @@
 
 **2.4.2 : Ontwerp schetsen user generated content**
 
-Mogelijke bewijslast :  Userstory interactie schets met Justus / Wireflow alle mogelijke states van interactie schets
+Mogelijke bewijslast :  Userstory interactie schets met Justus / Wireflow alle mogelijke states van interactie schets / Workshop progressive enhancement.
 
 **2.1.3 : Testen welke CSS features in een browser worden ondersteund**
 
