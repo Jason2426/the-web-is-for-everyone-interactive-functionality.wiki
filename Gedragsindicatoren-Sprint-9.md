@@ -25,3 +25,5 @@ Mogelijke bewijslast :
 Mogelijke bewijslast :
 
 ***
+
+Sprint 8 gedragscriteria checklist DONE  : 2.1.1, 2.3.1, 2.3.3, 2.4.1, 2.4.2 allemaal bewijstlast ingeleverd maar nog geen feedback op : 2.1.1 (2) en 2.3.1
