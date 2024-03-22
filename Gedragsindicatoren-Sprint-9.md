@@ -14,11 +14,11 @@ Mogelijke bewijslast : Workshop van maandag CSS features testen in verschillende
 
 **2.1.3 : Code / Design-review testen van website met verschillende browsers**
 
-Mogelijke bewijslast : Browserstack tests in verschillende browsers : safari, chrome, firefox en evt opera
+Mogelijke bewijslast : Browserstack tests in verschillende browsers : safari, chrome, firefox en evt opera, aria labels, visuele hierarchie in ontwerp en tests voor toegankelijkheid.
 
 **2.1.2 :  Reflecteren op de leertaken en midterm voorbereiden**
 
-Mogelijke bewijslast :
+Mogelijke bewijslast : Oplevering gemaakte project, combinatie ejs js express, workshops over progressive enhancement, user generated content, ui states, 
 
 **2.3.2 : Ontwerpkeuzes, ideeen en producten begrijpelijk overbrengen**
 
