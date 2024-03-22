@@ -10,7 +10,7 @@ Mogelijke bewijslast : Browserstack tests voor CSS features in verschillende bro
 
 **2.4.3 : Code strategie om websites te ontwerpen en bouwen die het altijd doen**
 
-Mogelijke bewijslast :
+Mogelijke bewijslast : Workshop van maandag CSS features testen in verschillende browsers. 
 
 **2.1.3 : Code / Design-review testen van website met verschillende browsers**
 
@@ -27,3 +27,4 @@ Mogelijke bewijslast :
 ***
 
 Sprint 8 gedragscriteria checklist DONE  : 2.1.1, 2.3.1, 2.3.3, 2.4.1, 2.4.2 allemaal bewijstlast ingeleverd maar nog geen feedback op : 2.1.1 (2)
+
