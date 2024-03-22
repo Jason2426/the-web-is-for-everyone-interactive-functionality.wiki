@@ -22,7 +22,7 @@ Mogelijke bewijslast :
 
 **2.3.2 : Ontwerpkeuzes, ideeen en producten begrijpelijk overbrengen**
 
-Mogelijke bewijslast :
+Mogelijke bewijslast : Retrospect / Sprint review . Uitleggen aan opdrachtgever waarom ik voor keuzes heb gekozen.
 
 ***
 
