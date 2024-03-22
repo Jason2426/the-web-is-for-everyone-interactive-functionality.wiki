@@ -28,3 +28,9 @@ Mogelijke bewijslast : Retrospect / Sprint review . Uitleggen aan opdrachtgever 
 
 Sprint 8 gedragscriteria checklist DONE  : 2.1.1, 2.3.1, 2.3.3, 2.4.1, 2.4.2 allemaal bewijstlast ingeleverd maar nog geen feedback op : 2.1.1 (2)
 
+
+***
+
+Feedback 2.1.1(2) 2.1.1 (2)
+
+Goed inzicht dat je meer tijd wil nemen voor de aanpassingen in het ontwerp. Heb je ook iets gedaan met Krijn zijn feedback over integreren? Dat zie ik nu nog niet terug maar misschien komt dat nog?
