@@ -9,11 +9,11 @@ Op deze pagina reflecteer ik per week op mijn manier van werken, gemaakte werk e
 
 ***
 
-## Week 1 
-Het begin van week 1 was even strugglen, ik merkte dat er nog veel gedaan moest worden en dat mijn geschreven HTML & CSS van de voorgaande sprint veel semantischer en dus beter geschreven kon worden dus hier was ik mee begonnen, hopelijk kan ik de volgende keren dit voorkomen door iets meer aandacht te besteden aan het schrijven van semantische HTML, CSS en eventuele javascript. 
+## Week 1 🆗 
+Het begin van week 1 was even strugglen, ik merkte dat er nog veel gedaan moest worden en dat mijn geschreven HTML & CSS van de voorgaande sprint veel semantischer en dus beter geschreven kon worden dus hier was ik uiteindelijk mee begonnen, hopelijk kan ik de volgende keren dit voorkomen door wat meer aandacht te besteden aan het schrijven van semantische HTML, CSS en eventuele javascript. 
 
 **Wat ging er goed?**
-Voor mijn gevoel ging het herstructureren van mijn HTML en CSS redelijk vloeiend en soepel. Ik heb mijn HTML & CSS dusdanig kunnen structureren en duidelijker kunnen maken. Ik ben ook zeer tevreden dat ik dit heb gedaan want dit gaf mij een soort opgelucht gevoel en motivatie om weer verder te werken. Wat ik voorgaande projecten niet heb gedaan is een To Do list gebruiken voor het bouwen, het opsplitsen van kleine taken zodat ik een duidelijk overzicht heb van wat mij te doen staat. Dit heb ik in week 1 dus voor het eerst gebruikt en werkt voor mij super fijn want het geeft mij een duidelijk overzicht en een gevoel dat ik gestructureerd bezig ben.
+Voor mijn gevoel ging het herstructureren van mijn HTML en CSS redelijk vloeiend en soepel. Ik heb mijn HTML & CSS dusdanig kunnen structureren en duidelijker kunnen maken. Ik ben ook zeer tevreden dat ik dit heb gedaan want dit gaf mij een soort opgelucht gevoel en wat motivatie om weer verder te werken. Wat ik voorgaande projecten niet heb gedaan is een To Do list gebruiken voor het bouwen, het opsplitsen van kleine taken zodat ik een duidelijk overzicht heb van wat mij te doen staat. Dit heb ik in week 1 dus voor het eerst gebruikt en werkt voor mij fijn want het geeft mij een duidelijk overzicht en een gevoel dat ik gestructureerd bezig ben.
 
 **Wat ging er minder?** 
 Een paar dagen was ik een beetje overweldigd, WAAROm? weet ik niet precies. Ik denk dat dit kwam door de code die ik gefixt wilde hebben, soms dacht ik dat er veel gedaan moest worden en dat het moeilijk zal zijn maar dat viel eigenlijk erg mee. Het overschatten van taken die me te doen stond bracht mij dus af en toe een overweldigend gevoel maar door alles op een rijtje te zetten in een To Do List en de taken op te splitsen heb ik dit gelukkig deels kunnen voorkomen. 
