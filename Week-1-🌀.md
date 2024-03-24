@@ -227,5 +227,60 @@ document.addEventListener("DOMContentLoaded", function() {
 ```
 
 ## Analyseer fase 4 🌀 
-Na het bouwen merkte ik dat er nog een aantal dingen gefixt moesten worden onder andere in het hamburger menu, de svgs zijn klikbaar maar het gebruik van buttons is beter voor de toegankelijkheid dit zal ik nog ff moeten fixen met styling. Ook de functie voor het kopieren van de link is nog niet optimaal en zal makkelijker en beter kunnen. Voor mijn gevoel moet er nog veel gedaan worden en is het handig om alles weer ff op een overzichtelijk rijtje te zetten.
+Na het bouwen merkte ik dat er nog een aantal dingen gefixt moesten worden onder andere in het hamburger menu, de svgs zijn klikbaar maar het gebruik van buttons is beter voor de toegankelijkheid dit zal ik nog ff moeten fixen met styling. Ook de functie voor het kopieren van de link is nog niet optimaal en zal semantischer en beter kunnen. Voor mijn gevoel moet er nog veel gedaan worden en is het handig om alles weer ff op een overzichtelijk rijtje te zetten.
 
+To Do : 
+
+- Hamburger menu toegankelijker maken doormiddel van buttons 
+
+- Javascript code voor de link button optimaliseren en zo semantisch mogelijk maken 
+
+- Als deze taken gedaan zijn nieuwe taken toevoegen aan To DO.
+
+*** 
+
+## Bouw fase 4 
+
+Hamburger menu gefixt > De positie van de close button werd gecentreerd omdat ik voorheen de svg een specifiek % als width en height meegaf, dit heb ik vervangen voor pixels daardoor staat die nu mooi. 
+
+```html 
+<button class="close_icon" aria-label="Close Menu">
+            <svg viewBox="-0.5 0 25 25" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="#000000">
+                <g id="SVGRepo_bgCarrier" stroke-width="0" />
+                <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round" />
+                <g id="SVGRepo_iconCarrier">
+                    <path d="M3 21.32L21 3.32001" stroke="#0a0a0a" stroke-width="1.5" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                    <path d="M3 3.32001L21 21.32" stroke="#0a0a0a" stroke-width="1.5" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                </g>
+            </svg>
+        </button>
+```
+
+De javascript code voor de link kopieer button semantischer gemaakt en kwa functionaliteit versimpelt. 
+
+```js 
+document.querySelector('.copy_button').addEventListener('click', function(event) {
+    event.preventDefault(); // Prevent default button behavior
+
+    // Get the current URL
+    var fullLink = window.location.href;
+
+    // Copy the URL to the clipboard
+    navigator.clipboard.writeText(fullLink)
+        .then(function() {
+            // Show success message
+            copySuccess.hidden = false;
+            copySuccess.style.display = 'flex';
+            copySuccess.style.alignItems = 'center';
+            // Hide copy button
+            event.target.hidden = true;
+        })
+        .catch(function(err) {
+            // Handle errors
+            console.error('Error copying link to clipboard: ', err);
+            alert('Link kopieren mislukt..');
+        });
+});
+```
