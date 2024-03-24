@@ -291,4 +291,4 @@ Naast het fixen van het menu en de javascript code heb ik ook een aantal styling
 
 To Do : 
 
-# [Reflection and review Week 1 ]()
+# [Reflection and review Week 1 ](https://github.com/Jason2426/the-web-is-for-everyone-interactive-functionality/wiki/Reflection-and-Review#week-1)
