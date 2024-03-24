@@ -7,6 +7,8 @@ Op deze pagina reflecteer ik per week op mijn manier van werken, gemaakte werk e
 
 * Wat kon beter en hoe kan ik het de volgende keer beter doen? 
 
+***
+
 ## Week 1 
 
 ***
