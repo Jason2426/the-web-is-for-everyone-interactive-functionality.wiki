@@ -287,8 +287,6 @@ document.querySelector('.copy_button').addEventListener('click', function(event)
 });
 ```
 ## Analyseer fase 5 🌀 
-Naast het fixen van het menu en de javascript code heb ik ook een aantal styling fixes gedaan. Nu is de taak nieuwe taken toevoegen aan mijn To Do list voor de aankomende week. 
+Naast het fixen van het menu en de javascript code heb ik ook een aantal styling fixes gedaan. 
 
-To Do : 
-
-# [Reflection and review Week 1 ](https://github.com/Jason2426/the-web-is-for-everyone-interactive-functionality/wiki/Reflection-and-Review#week-1)
+Lees mijn reflectie voor week 1 op deze pagina > [Reflection and review Week 1 ](https://github.com/Jason2426/the-web-is-for-everyone-interactive-functionality/wiki/Reflection-and-Review#week-1)
