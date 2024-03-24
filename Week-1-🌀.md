@@ -226,7 +226,9 @@ document.addEventListener("DOMContentLoaded", function() {
 
 ```
 
-## Analyseer fase 4 🌀 
+***
+
+# Analyseer fase 4 🌀 
 Na het bouwen merkte ik dat er nog een aantal dingen gefixt moesten worden onder andere in het hamburger menu, de svgs zijn klikbaar maar het gebruik van buttons is beter voor de toegankelijkheid dit zal ik nog ff moeten fixen met styling. Ook de functie voor het kopieren van de link is nog niet optimaal en zal semantischer en beter kunnen. Voor mijn gevoel moet er nog veel gedaan worden en is het handig om alles weer ff op een overzichtelijk rijtje te zetten.
 
 To Do : 
@@ -239,7 +241,7 @@ To Do :
 
 *** 
 
-## Bouw fase 4 
+# Bouw fase 4 🌀 
 
 Hamburger menu gefixt > De positie van de close button werd gecentreerd omdat ik voorheen de svg een specifiek % als width en height meegaf, dit heb ik vervangen voor pixels daardoor staat die nu mooi. 
 
@@ -284,3 +286,9 @@ document.querySelector('.copy_button').addEventListener('click', function(event)
         });
 });
 ```
+## Analyseer fase 5 🌀 
+Naast het fixen van het menu en de javascript code heb ik ook een aantal styling fixes gedaan. Nu is de taak nieuwe taken toevoegen aan mijn To Do list voor de aankomende week. 
+
+To Do : 
+
+# [Reflection and review Week 1 ]()
