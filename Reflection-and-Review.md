@@ -1,5 +1,7 @@
 Op deze pagina reflecteer ik per week op mijn gemaakte werk en ook mijn bijgehouden documentatie zodat ik specifiek weet wat er goed ging of minder goed. Dit doe ik om eventuele struggles van de voorgaande week op te lossen of te voorkomen in de aankomende week/weken.
 
+Vragen die ik zal invullen voor mezelf : Wat ging er goed en waarom? Wat ging minder / waar liep ik tegen aan en waarom? Wat kon beter en hoe kan ik het de volgende keer beter doen? 
+
 ## Week 1 
 
 ***
