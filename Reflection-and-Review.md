@@ -1,4 +1,4 @@
-Op deze pagina reflecteer ik per week op mijn gemaakte werk en ook mijn bijgehouden documentatie zodat ik specifiek weet wat er goed ging of minder goed. Dit doe ik om eventuele struggles van de voorgaande week op te lossen of te voorkomen in de aankomende week/weken. Ik zal vooral de vraag WAAROM iets goed of slecht ging proberen te antwoorden zodat ik zo specifiek mogelijk ben. 
+Op deze pagina reflecteer ik per week op mijn manier van werken, gemaakte werk en ook mijn bijgehouden documentatie zodat ik specifiek weet wat er goed ging of minder goed. Dit doe ik om eventuele struggles van de voorgaande week op te lossen of te voorkomen in de aankomende week/weken. Ik zal vooral de vraag WAAROM iets goed of slecht ging proberen te antwoorden zodat ik zo specifiek mogelijk ben. 
 
 **Vragen die ik zal invullen voor mezelf :**
 * Wat ging er goed en waarom? 
