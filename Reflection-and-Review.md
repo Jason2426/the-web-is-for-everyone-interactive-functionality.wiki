@@ -23,6 +23,13 @@ Een paar dagen was ik een beetje overweldigd, WAAROm? weet ik niet precies. Ik d
 **Wat kon beter? (en hoe)**
 ??? 
 
+Doelen voor week de volgende week 🎯 
+
+* De toegankelijkheid van de website optimaliseren door te testen
+
+* Navigatiebar voor desktop ontwerpen en realiseren
+
+*
 
 ***
 
