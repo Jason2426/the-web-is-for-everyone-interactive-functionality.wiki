@@ -14,6 +14,9 @@
 ## [:Focus state](https://developer.mozilla.org/en-US/docs/Web/CSS/:focus)
 > Voor keyboard users
 
+## [Aria-Label](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Attributes/aria-label)
+> Improve accessibility 
+
 # Others ⭕ 
 
 ## [Browserstack 🌐 ](https://www.browserstack.com/)
