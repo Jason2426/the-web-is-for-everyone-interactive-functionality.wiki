@@ -20,5 +20,5 @@
 # Others ⭕ 
 
 ## [Browserstack 🌐 ](https://www.browserstack.com/)
-> Testen van je site op andere browsersyuuhhh
+> Testen van je site op andere browserss
 
