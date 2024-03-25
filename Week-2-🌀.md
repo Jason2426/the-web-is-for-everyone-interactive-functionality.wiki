@@ -97,4 +97,8 @@ if (copyButton) {
 
 ```
 
+# Analyseer fase 2 🌀 
+
+# Ontwerp fase 2 🌀 
+
 
