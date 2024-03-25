@@ -20,7 +20,7 @@
 1. Het 'cubic-bezier' element werkt voor bijna alle browsers en is voor een paar dus nog unknown. 
 > Alternatieven : ease, ease-in, ease-out, steps of een lineare transitie 
 
-2. Het l'ine-clamp' element werkt ook voor bijna alle browsers maar nog niet voor IE en Opera Mini. 
+2. Het line-clamp' element werkt ook voor bijna alle browsers maar nog niet voor IE en Opera Mini. 
 > Alternatieven : overflow : hidden of text-overflow : elpisis
 
 3. Het 'white-space' element werkt voor de meeste browsers maar is voor een paar nog unknown. 
