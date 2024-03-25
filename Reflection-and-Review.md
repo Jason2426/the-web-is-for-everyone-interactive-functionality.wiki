@@ -25,11 +25,10 @@ Een paar dagen was ik een beetje overweldigd, WAAROm? weet ik niet precies. Ik d
 
 Doelen voor week de volgende week 🎯 
 
-* De toegankelijkheid van de website optimaliseren door te testen
+* Navigatiebar voor desktop ontwerpen en realiseren (Tip van Cyd : Desktop first)
 
-* Navigatiebar voor desktop ontwerpen en realiseren
 
-*
+* De toegankelijkheid van de website optimaliseren door te testen (Browserstack, Lighthouse en W3C Validator)
 
 ***
 
