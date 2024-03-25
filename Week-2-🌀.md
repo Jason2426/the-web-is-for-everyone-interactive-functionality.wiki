@@ -8,9 +8,11 @@
 
 2. Het <section> element werkt voor alle browsers. Alternatieven : <article> of <div> 
 
-3. Het <span> element werkt voor alle browsers. Alternatieven : <strong>, <em>, <a>, <code> of <div>
+3. Het <span> element werkt voor alle browsers. Alternatieven : <strong, <em, <a, <code of <div>
 
-**CSS elementen ** : 
+***
+
+**CSS elementen** : 
 
 1. Het cubic-bezier element werkt voor bijna alle browsers en is voor een paar dus nog unknown. Alternatieven : ease, ease-in, ease-out, steps of een lineare transitie 
 
