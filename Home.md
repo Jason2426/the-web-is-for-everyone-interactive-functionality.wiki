@@ -5,7 +5,7 @@
 > Week 1 van de sprint, POST opdracht (link kopieer knop) en meer... 
 
 # [Week 2 🌀 ](https://github.com/Jason2426/the-web-is-for-everyone-interactive-functionality/wiki/Week-2-%F0%9F%8C%80)
-> Week 2 van de sprint, 
+> Week 2 van de sprint, het verbeteren van de code en de toegankelijkheid van de website. 
 
 # [Week 3 🌀 ]()
 > Week 3 van de sprint, 
