@@ -2,7 +2,7 @@
 
 ## Opdracht Can I Use ?
 
-**HTML elementen** : 
+### **HTML elementen** : 
 
 1. Het 'svg' element werkt in alle bestaande browsers. 
 > Alternatieven :  proberen iets te tekenen of een IMG, PNG, JPEG kunnen gebruiken
@@ -15,7 +15,7 @@
 
 ***
 
-**CSS elementen** : 
+### **CSS elementen** : 
 
 1. Het 'cubic-bezier' element werkt voor bijna alle browsers en is voor een paar dus nog unknown. 
 > Alternatieven : ease, ease-in, ease-out, steps of een lineare transitie 
@@ -27,7 +27,7 @@
 > Alternatieven : display: inline-block, word-wrap, overflow-wrap of overflow-wrap: break-word
 
 
-**Interssante/Opvallende ontdekkingen**
+### **Interssante/Opvallende ontdekkingen**
 
 * InternetExplorerer word niet meer geupdate dus nieuwerere elementen zou je niet meer kunnen gebruiken op deze browser zoals scroll driven animations bijvoorbeeld. 
 
@@ -35,5 +35,13 @@
 
 * De standaard/veelgebruikte HTML elementen zijn voor alle browsers gelukkig wel beschikbaar.
 
-* 
+* Scroll-driven animations worden nog niet volledig ondersteund door alle browsers 
+
+* De meest gebruikte browser van dit moment is Google Chrome door de snelheid, simpelheid en integratie met google services
+
+* De minst gebruikte browser op dit moment is InternetExplorer door de snelheid, gebrek van veiligheid en gelimiteerde functies.
+
+
+***
+
 
