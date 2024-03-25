@@ -62,15 +62,15 @@ transition-timing-function: linear; /* Constante snelheid */
 
 ### **Interssante/Opvallende ontdekkingen**
 
-* InternetExplorerer word niet meer geupdate dus nieuwerere elementen zou je niet meer kunnen gebruiken op deze browser zoals scroll driven animations bijvoorbeeld. 
+* InternetExplorerer word niet meer geupdate dus nieuwerere elementen zou je niet meer kunnen gebruiken op deze browser zoals scroll driven animations bijvoorbeeld en nog veel meer. 
 
-* Als er iets niet mogelijk is zijn er meestal wel oplossing voor met Javascript of een ander CSS element. 
+* Als er iets niet mogelijk is zijn er meestal wel oplossingen voor met Javascript of een ander CSS element. Die zullen natuurlijk niet precies hetzelfde werken.
 
-* De standaard/veelgebruikte HTML elementen zijn voor alle browsers gelukkig wel beschikbaar.
+* De standaard/veelgebruikte HTML elementen zijn voor bijna alle browsers gelukkig wel beschikbaar.
 
-* Scroll-driven animations worden nog niet volledig ondersteund door alle browsers 
+* Scroll-driven animations worden nog niet volledig ondersteund door alle browsers.
 
-* De meest gebruikte browser van dit moment is Google Chrome door de snelheid, simpelheid en integratie met google services
+* De meest gebruikte browser van dit moment is Google Chrome door de snelheid, simpelheid en integratie met google services.
 
 * De minst gebruikte browser op dit moment is InternetExplorer door de snelheid, gebrek van veiligheid en gelimiteerde functies.
 
