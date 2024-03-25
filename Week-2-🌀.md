@@ -26,3 +26,14 @@
 3. Het 'white-space' element werkt voor de meeste browsers maar is voor een paar nog unknown. 
 > Alternatieven : display: inline-block, word-wrap, overflow-wrap of overflow-wrap: break-word
 
+
+**Interssante/Opvallende ontdekkingen**
+
+* InternetExplorerer word niet meer geupdate dus nieuwerere elementen zou je niet meer kunnen gebruiken op deze browser zoals scroll driven animations bijvoorbeeld. 
+
+* Als er iets niet mogelijk is zijn er meestal wel oplossing voor met Javascript of een ander CSS element. 
+
+* De standaard/veelgebruikte HTML elementen zijn voor alle browsers gelukkig wel beschikbaar.
+
+* 
+
