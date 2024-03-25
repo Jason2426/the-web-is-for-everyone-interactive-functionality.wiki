@@ -21,7 +21,7 @@ Daarnaast word vaak het `<img>` element als alternatief gebruikt maar hier zul j
 > Voorbeelden van alternatieven : Het gebruik van divs, articles of het main element zijn alternatieven maar aangezien deze op hetzelfde percentage browser word gesupport denk ik niet dat deze dan ook zouden werken. Je zult wel hetzelfde resultaat krijgen als het gebruik van een section als je een van deze alternatieven gebruikt. 
 
 3. Het 'span' element werkt voor 96.79% van alle browsers. Ook zal dit element genegeerd worden in de browser als het dit element niet support. 
-> Alternatieven : Volgends chatGPT zien er geen directe alternatieven voor het gebruik van het <span> element.
+> Alternatieven : Volgends chatGPT zien er geen directe alternatieven voor het gebruik van het <span> element. Eventueel andere inline-elementen zoals strong, em, b of u kunnen overwogen worden. 
 
 ### **CSS elementen** : 
 
