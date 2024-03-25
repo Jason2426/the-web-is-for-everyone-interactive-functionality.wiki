@@ -4,6 +4,8 @@
 
 De beste manier om een website te bouwen `Progressive Enhancement` : Bouw je website of applicatie met het principe van progressieve verbetering. Dit betekent dat je eerst een basisversie van je website ontwerpt die werkt in oudere browsers of in browsers die bepaalde elementen niet ondersteunen. Vervolgens voeg je geavanceerdere functies toe die worden verbeterd in browsers die ze ondersteunen.
 
+Fallback strategien maken voor als elementen niet gesupport worden
+
 ## **HTML elementen** : 
 
 1. Het 'svg' element werkt voor 98.07% van alle bestaande browsers. Als de browser (1.93%) geen SVG's support dan zal de browser het element niet herkennen dus automatisch negeren. 
@@ -43,8 +45,16 @@ transition-timing-function: steps(4); /* Vier discrete stappen */
 transition-timing-function: linear; /* Constante snelheid */
 ```
 
-2. Het line-clamp' element werkt ook voor bijna alle browsers maar nog niet voor IE en Opera Mini. 
-> Alternatieven : overflow : hidden of text-overflow : elpisis
+2. Het line-clamp' element werkt ook voor 97.2% van alle browsers. Omdat deze niet op Internet Explorerer werkt en dit de minst gebruikte browser op dit moment is zou je dit zo kunnen laten maar eventuele alternatieven : 
+
+> De onderstaande code zal niet hetzelfde resultaat hebben maar misschien is dit iets wat er het meest op lijkt. 
+```css
+.container {
+    max-height: 3em; /* Stel de gewenste hoogte in */
+    overflow: hidden; /* Verberg de overflow */
+}
+
+```
 
 3. Het 'white-space' element werkt voor de meeste browsers maar is voor een paar nog unknown. 
 > Alternatieven : display: inline-block, word-wrap, overflow-wrap of overflow-wrap: break-word
