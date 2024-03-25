@@ -2,7 +2,7 @@
 
 ## Opdracht Can I Use ?
 
-Zoek uit wat het element zou doen als de browser het element niet support. 
+Zoek ook uit wat het element zou doen als de browser het element niet support. En eventueel alternatieven die even goed zouden werken en semantisch zijn. 
 
 ### **HTML elementen** : 
 
