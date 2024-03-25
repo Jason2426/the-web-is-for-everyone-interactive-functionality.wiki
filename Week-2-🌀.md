@@ -6,8 +6,16 @@ Zoek ook uit wat het element zou doen als de browser het element niet support. E
 
 ### **HTML elementen** : 
 
-1. Het 'svg' element werkt in alle bestaande browsers. 
-> Alternatieven :  proberen iets te tekenen of een IMG, PNG, JPEG kunnen gebruiken
+1. Het 'svg' element word nu op 98.07% van alle bestaande browser gesupport. Als de browser (1.93%) geen SVG's support dan zal de browser het element niet herkennen dus automatisch negeren. 
+> Voorbeelden van alternatieven : 
+```css
+<object type="image/png" data="fallback.png">
+  <svg width="100" height="100">
+    <circle cx="50" cy="50" r="40" stroke="black" stroke-width="3" fill="red" />
+  </svg>
+</object>
+```
+Daarnaast word vaak het `<img>` element als alternatief gebruikt maar hier zul je niet precies hetzelfde resultaat mee krijgen. 
 
 2. Het 'section' element werkt voor alle browsers. 
 > Alternatieven : <article of <div
