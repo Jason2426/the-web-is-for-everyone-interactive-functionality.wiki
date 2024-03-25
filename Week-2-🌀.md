@@ -1,4 +1,4 @@
-# Testfase 1 🌀 
+# Analyseer/Test fase 1 🌀 
 
 ## Opdracht Can I Use ?
 
@@ -45,5 +45,25 @@ Zoek ook uit wat het element zou doen als de browser het element niet support. E
 
 
 ***
+
+# Bouw fase 1 
+
+Er zat een fout in mijn code waardoor het mobiele menu op de homepagina niet werkte. De .copybutton kon niet gevonden worden waardoor de code eronder voor het mobiele menu automatisch niet werd uitgevoerd 
+
+```js 
+/* Oude Code*/
+document.querySelector('.copy_button').addEventListener('click', function(event) {
+    event.preventDefault(); // Prevent default button behavior
+```
+
+```js 
+/* Verbeterde code */ 
+const copyButton = document.querySelector('.copy_button');
+if (copyButton) {
+    copyButton.addEventListener('click', function (event) {
+        event.preventDefault(); // Prevent default button behavior
+
+
+```
 
 
