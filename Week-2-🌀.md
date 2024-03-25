@@ -15,8 +15,6 @@ Zoek ook uit wat het element zou doen als de browser het element niet support. E
 3. Het 'span' element werkt voor alle browsers. 
 > Alternatieven : <strong, <em, <a, <code of <div
 
-***
-
 ### **CSS elementen** : 
 
 1. Het 'cubic-bezier' element werkt voor bijna alle browsers en is voor een paar dus nog unknown. 
