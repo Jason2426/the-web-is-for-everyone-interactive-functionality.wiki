@@ -4,9 +4,9 @@
 
 Zoek ook uit wat het element zou doen als de browser het element niet support. En eventueel alternatieven die even goed zouden werken en semantisch zijn. 
 
-### **HTML elementen** : 
+## **HTML elementen** : 
 
-1. Het 'svg' element word nu op 98.07% van alle bestaande browser gesupport. Als de browser (1.93%) geen SVG's support dan zal de browser het element niet herkennen dus automatisch negeren. 
+1. Het 'svg' element werkt voor 98.07% van alle bestaande browsers. Als de browser (1.93%) geen SVG's support dan zal de browser het element niet herkennen dus automatisch negeren. 
 > Voorbeelden van alternatieven : 
 ```css
 <object type="image/png" data="fallback.png">
@@ -17,11 +17,11 @@ Zoek ook uit wat het element zou doen als de browser het element niet support. E
 ```
 Daarnaast word vaak het `<img>` element als alternatief gebruikt maar hier zul je niet precies hetzelfde resultaat mee krijgen. 
 
-2. Het 'section' element werkt voor alle browsers. 
-> Alternatieven : <article of <div
+2. Het 'section' element werkt voor 96.83% van alle browsers. Hetzelfde wat geldt voor het svg element zal de browser ook doen bij het section element. Elementen die tussen de section staan zullen geen veranderingen meekrijgen. 
+> Voorbeelden van alternatieven : Het gebruik van divs, articles of het main element zijn alternatieven maar aangezien deze op hetzelfde percentage browser word gesupport denk ik niet dat deze dan ook zouden werken. Je zult wel hetzelfde resultaat krijgen als het gebruik van een section als je een van deze alternatieven gebruikt. 
 
-3. Het 'span' element werkt voor alle browsers. 
-> Alternatieven : <strong, <em, <a, <code of <div
+3. Het 'span' element werkt voor 96.79% van alle browsers. Ook zal dit element genegeerd worden in de browser als het dit element niet support. 
+> Alternatieven : Volgends chatGPT zien er geen directe alternatieven voor het gebruik van het <span> element.
 
 ### **CSS elementen** : 
 
