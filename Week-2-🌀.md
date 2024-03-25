@@ -2,7 +2,7 @@
 
 ## Opdracht Can I Use ?
 
-Zoek ook uit wat het element zou doen als de browser het element niet support. En eventueel alternatieven die even goed zouden werken en semantisch zijn. 
+De beste manier om een website te bouwen Progressive Enhancement : Bouw je website of applicatie met het principe van progressieve verbetering. Dit betekent dat je eerst een basisversie van je website ontwerpt die werkt in oudere browsers of in browsers die bepaalde elementen niet ondersteunen. Vervolgens voeg je geavanceerdere functies toe die worden verbeterd in browsers die ze ondersteunen.
 
 ## **HTML elementen** : 
 
@@ -25,8 +25,23 @@ Daarnaast word vaak het `<img>` element als alternatief gebruikt maar hier zul j
 
 ### **CSS elementen** : 
 
-1. Het 'cubic-bezier' element werkt voor bijna alle browsers en is voor een paar dus nog unknown. 
-> Alternatieven : ease, ease-in, ease-out, steps of een lineare transitie 
+1. Het 'cubic-bezier' element werkt voor 96.78% van alle browsers. 
+
+> Alternatieven : 
+
+```css 
+transition-timing-function: ease-out; /* Uitfaden */
+transition-timing-function: ease-in; /* Infaden */
+transition-timing-function: ease-in-out; /* Infaden en uitfaden */
+```
+
+```css
+transition-timing-function: steps(4); /* Vier discrete stappen */
+```
+
+```css
+transition-timing-function: linear; /* Constante snelheid */
+```
 
 2. Het line-clamp' element werkt ook voor bijna alle browsers maar nog niet voor IE en Opera Mini. 
 > Alternatieven : overflow : hidden of text-overflow : elpisis
