@@ -46,7 +46,7 @@ Zoek ook uit wat het element zou doen als de browser het element niet support. E
 
 ***
 
-# Bouw fase 1 
+# Bouw fase 1 🌀 
 
 Er zat een fout in mijn code waardoor het mobiele menu op de homepagina niet werkte. De .copybutton kon niet gevonden worden waardoor de code eronder voor het mobiele menu automatisch niet werd uitgevoerd 
 
