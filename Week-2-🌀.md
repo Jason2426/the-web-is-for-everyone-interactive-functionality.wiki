@@ -2,6 +2,8 @@
 
 ## Opdracht Can I Use ?
 
+Zoek uit wat het element zou doen als de browser het element niet support. 
+
 ### **HTML elementen** : 
 
 1. Het 'svg' element werkt in alle bestaande browsers. 
