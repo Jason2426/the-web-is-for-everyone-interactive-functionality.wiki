@@ -203,6 +203,8 @@ Na de javascript code fix heb ik de desktop navbar gemaakt. De hamburger menu st
 ## Bouw fase en Test fase 2 🌀  
 Na het maken van de desktop nav ben ik begonnen met het verbeteren van de toegankelijkheid van de website en ben ik begonnen bij de code. Door aria-labels toe te voegen en te checken of ik semantische HTML heb geschreven. 
 
+!Probleem als je met keyboard door de site heen navigeert ga je  door het mobiele menu heen en ook de desktop menu! Hoe los ik dit op?
+
  - Website verbeteren voor mensen die door de website navigeren met keyboard only
 
  - Website verbeteren voor screenreaders
