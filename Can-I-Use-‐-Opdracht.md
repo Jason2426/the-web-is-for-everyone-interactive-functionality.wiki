@@ -56,13 +56,13 @@ transition-timing-function: linear; /* Constante snelheid */
 
 > Alternatieven : display: inline-block, word-wrap, overflow-wrap of overflow-wrap: break-word
 
-Conclusie : 
+### Conclusie
 
 Gelukkig worden mijn meest gebruikte HTML en CSS elementen gesupport door een grote meerderheid van de browsers. Natuurlijk kun je tijdens het maken van een website niet met letterlijk alle browsers rekening houden, een goed voorbeeld is Internet Explorer. IE word niet meer geupdate en dus worden nieuwere HTML & CSS elementen niet gesupport, als alleen IE het element niet support en de rest wel is het niet het einde van de wereld en zou je geen alternatief hoeven te gebruiken of het gewoon zo laten. 
 
 Er zijn bijna altijd wel alternatieven te bedenken en te maken vooral met CSS en Javascript, of je het zelfde resultaat krijgt is dan nog de vraag.
 
-### **Interssante/Opvallende ontdekkingen**
+## **Interssante/Opvallende ontdekkingen**
 
 * InternetExplorerer word niet meer geupdate dus nieuwere elementen zou je niet meer kunnen gebruiken op deze browser zoals scroll driven animations bijvoorbeeld en nog veel meer. 
 
