@@ -139,6 +139,12 @@ Na de javascript code fix heb ik de desktop navbar gemaakt. De hamburger menu st
 
 # Test fase 1 🌀 
 
-Na het afmaken van de responsive navbar, het herstructureren van mijn HTMl,CSS en het fixen van bugs ben ik gaan testen of je door de site kunt navigeren met alleen keyboard en of de elementen in de juiste volgorde worden geselecteerd. Tijdens het testen ben ik erachter gekomen dat in de HTML mijn mobiele menu en desktop menu nog in de HTML staan waardoor die twee keer door de beschikbare paginas heen probeert te navigeren
+**Verbeteren toegankelijkheid**
+
+Na het afmaken van de responsive navbar, het herstructureren van mijn HTML,CSS en het fixen van bugs ben ik gaan testen of je door de site kunt navigeren met alleen keyboard en of de elementen in de juiste volgorde worden geselecteerd. Tijdens het testen ben ik erachter gekomen dat in de HTML mijn mobiele menu en desktop menu beide nog in de HTML staan waardoor die twee keer door de paginas in de menus heen navigeert en daarna pas de rest van de pagina. Daarnaast werkt het navigeren op de detailpage ook niet waarschijnlijk door de EJS content die ik op de pagina laat zien. 
+
+# Analyseer fase 1 
+
+Hoe de fuc ga ik dit oplossen? 
 
 
