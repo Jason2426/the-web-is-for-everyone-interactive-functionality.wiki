@@ -1,16 +1,17 @@
 # Analyseer fase 1 🌀 
 
-Aan het einde van week 1 heb ik een [Week 1 / Reflectie](https://github.com/Jason2426/the-web-is-for-everyone-interactive-functionality/wiki/Reflection-and-Review#week-1-) geschreven over hoe ik vond dat het ging maar ook heb ik twee doelen gesteld voor het begin van deze week: 
+Aan het einde van week 1 heb ik een [Week 1 / Reflectie](https://github.com/Jason2426/the-web-is-for-everyone-interactive-functionality/wiki/Reflection-and-Review#week-1-) geschreven over hoe ik vond dat het ging maar ook heb ik een aantal doelen gesteld voor het begin van deze week: 
 
 * Bug fixes, HTML & CSS herstructureren en Javascript code optimaliseren. 
 
-* Navigatiebar voor desktop ontwerpen en realiseren (Tip van Cyd : Desktop first)
+* Navigatiebar voor desktop realiseren (Tip van Cyd : Desktop first)
 
-* De toegankelijkheid van de website optimaliseren door te testen (Browserstack, Lighthouse en W3C Validator)
+* De toegankelijkheid van de website optimaliseren (Door semantisch HTML te schrijven en te testen met Browserstack, Lighthouse en W3C Validator)
 
-De toegankelijkheid van de website optimaliseren door semantisch HTML te schrijven en te testen (Browserstack, Lighthouse en W3C Validator)
+Ik ben van plan om deze doelen op te splitsen in taken en die toe te voegen aan mijn TDL. 
 
-### [Opdracht / Can I use](https://github.com/Jason2426/the-web-is-for-everyone-interactive-functionality/wiki/Can-I-Use-%E2%80%90-Opdracht)
+### [Opdracht / Can I use :accessibility: ](https://github.com/Jason2426/the-web-is-for-everyone-interactive-functionality/wiki/Can-I-Use-%E2%80%90-Opdracht)
+> De opdracht Can I use, kijk of je gebruikte HTML&CSS elementen werken voor alle browsers, zo niet zijn er dan alternatieven voor of kun je dit accepteren en zo laten.
 
 # Bouw fase 1 🌀 
 
