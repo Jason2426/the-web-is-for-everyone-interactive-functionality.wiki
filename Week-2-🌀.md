@@ -211,9 +211,3 @@ Na het maken van de desktop nav ben ik begonnen met het verbeteren van de toegan
 
 Wat zijn de meest gebruikte browser naast Chrome van dit moment en die testen in browser stack : Safari, Firefox en Edge
 Layout test nu. 
-
-# Analyseer fase 2 🌀 
-
-# Ontwerp fase 2 🌀 
-
-
