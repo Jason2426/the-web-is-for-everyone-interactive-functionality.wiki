@@ -17,6 +17,8 @@
 ## [Aria-Label](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Attributes/aria-label)
 > Improve accessibility 
 
+## [TabIndex](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/tabindex?retiredLocale=nl)
+
 # Others ⭕ 
 
 ## [Browserstack 🌐 ](https://www.browserstack.com/)
