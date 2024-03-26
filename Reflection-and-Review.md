@@ -20,13 +20,11 @@ Voor mijn gevoel ging het herstructureren van mijn HTML en CSS redelijk vloeiend
 
 Een paar dagen was ik een beetje overweldigd, WAAROm? weet ik niet precies. Ik denk dat dit kwam door de code die ik gefixt wilde hebben, soms dacht ik dat er veel gedaan moest worden en dat het moeilijk zal zijn maar dat viel eigenlijk erg mee. Het overschatten van taken die me te doen stond bracht mij dus af en toe een overweldigend gevoel maar door alles op een rijtje te zetten in een To Do List en de taken op te splitsen heb ik dit gelukkig deels kunnen voorkomen. 
 
-**Wat kon beter? (en hoe)**
-??? 
-
 Doelen voor week de volgende week 🎯 
 
-* Navigatiebar voor desktop ontwerpen en realiseren (Tip van Cyd : Desktop first)
+* Bug fixes, HTML & CSS herstructureren en Javascript code optimaliseren. 
 
+* Navigatiebar voor desktop ontwerpen en realiseren (Tip van Cyd : Desktop first)
 
 * De toegankelijkheid van de website optimaliseren door te testen (Browserstack, Lighthouse en W3C Validator)
 
