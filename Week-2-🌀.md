@@ -208,6 +208,8 @@ Na het maken van de desktop nav ben ik begonnen met het verbeteren van de toegan
  - Website verbeteren voor mensen die door de website navigeren met keyboard only
 
  - Website verbeteren voor screenreaders
+
+Wat zijn de meest gebruikte browser naast Chrome van dit moment en die testen in browser stack : Safari, Firefox en Edge
  
 
 # Analyseer fase 2 🌀 
