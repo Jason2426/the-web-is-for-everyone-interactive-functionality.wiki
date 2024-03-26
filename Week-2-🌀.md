@@ -1,6 +1,14 @@
 # Analyseer fase 1 🌀 
 
-Aan het einde van week 1 heb ik een aantal doelen gesteld voor deze week. 
+Aan het einde van week 1 heb ik een [Week 1 / Reflectie](https://github.com/Jason2426/the-web-is-for-everyone-interactive-functionality/wiki/Reflection-and-Review#week-1-) geschreven over hoe ik vond dat het ging maar ook heb ik twee doelen gesteld voor het begin van deze week: 
+
+* Bug fixes, HTML & CSS herstructureren en Javascript code optimaliseren. 
+
+* Navigatiebar voor desktop ontwerpen en realiseren (Tip van Cyd : Desktop first)
+
+* De toegankelijkheid van de website optimaliseren door te testen (Browserstack, Lighthouse en W3C Validator)
+
+De toegankelijkheid van de website optimaliseren door te testen (Browserstack, Lighthouse en W3C Validator)
 
 ### [Opdracht / Can I use](https://github.com/Jason2426/the-web-is-for-everyone-interactive-functionality/wiki/Can-I-Use-%E2%80%90-Opdracht)
 
