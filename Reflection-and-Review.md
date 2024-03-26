@@ -34,11 +34,11 @@ Doelen voor week de volgende week 🎯
 
 ***
 
-## Week 2 
+## Week 2 :accessibility: 
 
 ***
 
-## Week 3 
+## Week 3 🏁 
 
 ***
 
