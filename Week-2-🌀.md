@@ -145,6 +145,8 @@ Na het afmaken van de responsive navbar, het herstructureren van mijn HTML,CSS e
 
 Daarnaast heb ik mijn website ook getest met browserstack op de twee meest gebruikte browsers naast Chrome, Safari en Firefox. De site ziet er hetzelfde uit als in Chrome. 
 
+Tests die ik nog wil doen : Screenreader, W3C validator en Lighthouse voor performance. 
+
 # Analyseer fase 1 
 
 Hoe de fuc* ga ik dit oplossen? 
