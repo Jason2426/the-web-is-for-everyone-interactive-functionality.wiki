@@ -15,15 +15,15 @@ Fallback strategien maken voor als elementen niet gesupport worden door een bepa
 </object>
 ```
 
-2. Het 'section' element werkt voor 96.83% van alle browsers. Hetzelfde wat geldt voor het svg element zal de browser ook doen bij het section element. Elementen die tussen de section staan zullen geen veranderingen meekrijgen. 
+2. Het 'section' element werkt voor 96.83% van alle bestaande browsers. Hetzelfde wat geldt voor het svg element zal de browser ook doen bij het section element. Elementen die tussen de section staan zullen geen veranderingen meekrijgen. 
 > Voorbeelden van alternatieven : Het gebruik van divs, articles of het main element zijn alternatieven maar aangezien deze op hetzelfde percentage browser word gesupport denk ik niet dat deze dan ook zouden werken. Je zult wel hetzelfde resultaat krijgen als het gebruik van een section als je een van deze alternatieven gebruikt. 
 
-3. Het 'span' element werkt voor 96.79% van alle browsers. Ook zal dit element genegeerd worden in de browser als het dit element niet support. 
+3. Het 'span' element werkt voor 96.79% van alle bestaande browsers. Ook zal dit element genegeerd worden in de browser als het dit element niet support. 
 > Alternatieven : Volgends chatGPT zien er geen directe alternatieven voor het gebruik van het <span> element. Eventueel andere inline-elementen zoals strong, em, b of u kunnen overwogen worden. 
 
 ### **CSS elementen** : 
 
-1. Het 'cubic-bezier' element werkt voor 96.78% van alle browsers. 
+1. Het 'cubic-bezier' element werkt voor 96.78% van alle bestaande browsers. 
 
 > Alternatieven : 
 
@@ -41,7 +41,7 @@ transition-timing-function: steps(4); /* Vier discrete stappen */
 transition-timing-function: linear; /* Constante snelheid */
 ```
 
-2. Het line-clamp' element werkt ook voor 97.2% van alle browsers. Omdat deze niet op Internet Explorerer werkt en dit de minst gebruikte browser op dit moment is zou je dit zo kunnen laten maar eventuele alternatieven : 
+2. Het line-clamp' element werkt ook voor 97.2% van alle bestaande browsers. Omdat deze niet op Internet Explorerer werkt en dit de minst gebruikte browser op dit moment is zou je dit zo kunnen laten maar eventuele alternatieven : 
 
 > De onderstaande code zal niet hetzelfde resultaat hebben maar misschien is dit iets wat er het meest op lijkt. 
 ```css
@@ -52,7 +52,7 @@ transition-timing-function: linear; /* Constante snelheid */
 
 ```
 
-3. Het 'white-space' element werkt voor 96.85% van alle browsers. Dit element is voor een aantal browsers nog unknown wat betekent dat het niet zal werken en niet herkent zal worden door de desbetreffende browsers. 
+3. Het 'white-space' element werkt voor 96.85% van alle bestaande browsers. Dit element is voor een aantal browsers nog unknown wat betekent dat het niet zal werken en niet herkent zal worden door de desbetreffende browsers. 
 
 > Alternatieven : display: inline-block, word-wrap, overflow-wrap of overflow-wrap: break-word
 
