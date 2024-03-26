@@ -18,10 +18,10 @@ Voor mijn gevoel ging het herstructureren van mijn HTML en CSS redelijk vloeiend
 
 **Wat ging er minder?** 
 
-Een paar dagen was ik een beetje overweldigd, WAAROm? weet ik niet precies. Ik denk dat dit kwam door de code die ik gefixt wilde hebben, soms dacht ik dat er veel gedaan moest worden en dat het moeilijk zal zijn maar dat viel eigenlijk erg mee. Het overschatten van taken die me te doen stond bracht mij dus af en toe een overweldigend gevoel maar door alles op een rijtje te zetten in een To Do List en de taken op te splitsen heb ik dit gelukkig deels kunnen voorkomen. 
+Een paar dagen was ik een beetje overweldigd, WAAROm? weet ik niet precies. Ik denk dat dit kwam door de code die ik gefixt wilde hebben, soms dacht ik dat er veel gedaan moest worden en dat het moeilijk zou zijn maar dat viel eigenlijk mee. Het overschatten van taken die me te doen stond bracht mij dus af en toe een overweldigend gevoel maar door alles op een rijtje te zetten in een To Do List en de taken op te splitsen heb ik dit gelukkig deels kunnen voorkomen. 
 
 **Wat ik hiervan heb geleerd**
-Het herstructureren van mijn HTML & CSS had ik kunnen voorkomen door wat meer tijd en aandacht te besteden tijdens het schrijven ervan en het eventueel te dubbelchecken. Dus hier zal ik de volgende keren proberen wat meer op te letten daarnaast had het mij ook een beter gevoel gegeven, bijvoorbeeld het gevoel dat ik gestructureerd aan het werk was. Voor het bouwen alles op een rijtje zetten, doelen en taken onderverdelen in wat kleinere taken voor het bouwen is voor mij een fijne manier van werken. Zo houd ik goed het overzicht en werk ik effectiever. 
+Het herstructureren van mijn HTML & CSS had ik kunnen voorkomen door wat meer tijd en aandacht te besteden tijdens het schrijven ervan en het eventueel te dubbelchecken. Dus hier zal ik de volgende keren proberen wat meer op te letten daarnaast had het mij ook een beter gevoel gegeven, bijvoorbeeld het gevoel dat ik gestructureerd aan het werk was. Voor het bouwen alles op een rijtje zetten, doelen en taken onderverdelen in wat kleinere taken voor het bouwen is voor mij een fijne manier van werken. Zo houd ik goed het overzicht en werk ik effectiever.
 
 Doelen voor week de volgende week 🎯 
 
