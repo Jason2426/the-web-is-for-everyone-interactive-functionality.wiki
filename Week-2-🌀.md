@@ -98,8 +98,6 @@ Na de javascript code fix heb ik de desktop navbar gemaakt. De hamburger menu st
         </div>
     </div>
 
-
-
     <section class="burger_menu_window">
         <button class="close_icon" aria-label="Close Menu">
             <svg viewBox="-0.5 0 25 25" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="#000000">
@@ -136,14 +134,3 @@ Na de javascript code fix heb ik de desktop navbar gemaakt. De hamburger menu st
 </nav>
 ```
 
-## Bouw fase en Test fase 2 🌀  
-Na het maken van de desktop nav ben ik begonnen met het verbeteren van de toegankelijkheid van de website en ben ik begonnen bij de code. Door aria-labels toe te voegen en te checken of ik semantische HTML heb geschreven. 
-
-!Probleem als je met keyboard door de site heen navigeert ga je  door het mobiele menu heen en ook de desktop menu! Hoe los ik dit op?
-
- - Website verbeteren voor mensen die door de website navigeren met keyboard only
-
- - Website verbeteren voor screenreaders
-
-Wat zijn de meest gebruikte browser naast Chrome van dit moment en die testen in browser stack : Safari, Firefox en Edge
-Layout test nu. 
