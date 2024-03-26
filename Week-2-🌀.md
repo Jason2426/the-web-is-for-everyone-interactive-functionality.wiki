@@ -8,7 +8,7 @@ Aan het einde van week 1 heb ik een [Week 1 / Reflectie](https://github.com/Jaso
 
 * De toegankelijkheid van de website optimaliseren door te testen (Browserstack, Lighthouse en W3C Validator)
 
-De toegankelijkheid van de website optimaliseren door te testen (Browserstack, Lighthouse en W3C Validator)
+De toegankelijkheid van de website optimaliseren door semantisch HTML te schrijven en te testen (Browserstack, Lighthouse en W3C Validator)
 
 ### [Opdracht / Can I use](https://github.com/Jason2426/the-web-is-for-everyone-interactive-functionality/wiki/Can-I-Use-%E2%80%90-Opdracht)
 
