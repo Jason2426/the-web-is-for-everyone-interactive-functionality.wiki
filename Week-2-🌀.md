@@ -32,7 +32,7 @@ if (copyButton) {
 
 ```
 
-Na de javascript code fix heb ik de desktop navbar gemaakt. De hamburger menu stond er al maar ik ben desktop first gaan doen om verwarring te voorkomen. Ik heb hier geen spannende ontwerp veranderingen in gemaakt maar gewoon bijna de zelfde als die van RedPers nagemaakt. Zie hieronder de HTML structuur van mijn geschreven HTML.  
+Na de javascript code fix heb ik de desktop navbar gemaakt. De hamburger menu stond er al maar ik ben desktop first gaan doen om verwarring te voorkomen. Ik heb hier geen spannende ontwerp veranderingen in gemaakt maar gewoon bijna de zelfde als die van RedPers nagemaakt. Zie hieronder de HTML structuur.
 
 ```html 
 
