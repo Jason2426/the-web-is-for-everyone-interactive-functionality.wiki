@@ -4,9 +4,9 @@ Fallback strategien maken voor als elementen niet gesupport worden door een bepa
 
 ## **HTML elementen** : 
 
-1. Het 'svg' element werkt voor 98.07% van alle bestaande browsers. Als de browser (1.93%) geen SVG's support dan zal de browser het element niet herkennen dus automatisch negeren. Daarnaast word vaak het `<img>` element als alternatief gebruikt maar hier zul je niet precies hetzelfde resultaat mee krijgen want SVG's verliezen geen kwaliteit als ze groter of kleiner worden gemaakt. 
+1. Het 'svg' element werkt voor 98.07% van alle bestaande browsers. Als een browser geen SVG's support dan zal de browser het element niet herkennen dus automatisch negeren. Daarnaast word vaak het `<img>` element als alternatief gebruikt maar hier zul je niet precies hetzelfde resultaat mee krijgen want SVG's verliezen geen kwaliteit als ze groter of kleiner worden gemaakt en imgs wel. 
 
-> Voorbeelden van alternatieven : 
+> Voorbeelden van een alternatief : 
 ```css
 <object type="image/png" data="fallback.png">
   <svg width="100" height="100">
@@ -23,7 +23,7 @@ Fallback strategien maken voor als elementen niet gesupport worden door een bepa
 
 ### **CSS elementen** : 
 
-1. Het 'cubic-bezier' element werkt voor 96.78% van alle bestaande browsers. 
+1. Het 'cubic-bezier' element werkt voor 96.78% van alle bestaande browsers en de support voor een aantal browsers is nog unknown. 
 
 > Alternatieven : 
 
