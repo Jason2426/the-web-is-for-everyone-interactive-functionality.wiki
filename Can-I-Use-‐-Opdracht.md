@@ -1,5 +1,3 @@
-## Opdracht Can I Use ?
-
 De beste manier om een website te bouwen `Progressive Enhancement` : Bouw je website of applicatie met het principe van progressieve verbetering. Dit betekent dat je eerst een basisversie van je website ontwerpt die werkt in oudere browsers of in browsers die bepaalde elementen niet ondersteunen. Vervolgens voeg je geavanceerdere functies toe die worden verbeterd in browsers die ze ondersteunen.
 
 Fallback strategien maken voor als elementen niet gesupport worden
