@@ -1,6 +1,8 @@
-# Analyseer/Test fase 1 🌀 
+# Analyseer fase 1 🌀 
 
+Aan het einde van week 1 heb ik een aantal doelen gesteld voor deze week. 
 
+### [Opdracht / Can I use](https://github.com/Jason2426/the-web-is-for-everyone-interactive-functionality/wiki/Can-I-Use-%E2%80%90-Opdracht)
 
 # Bouw fase 1 🌀 
 
