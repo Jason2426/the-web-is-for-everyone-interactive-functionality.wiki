@@ -155,6 +155,14 @@ Om te testen of ik semantisch HTML heb geschreven, heb ik mijn site eerst live g
 
 # Analyseer fase 1 
 
-Hoe ga ik het desktop of het mobiele menu niet laten zien in de HTML voor keyboard only users.
+Hoe kan ik het desktop of het mobiele menu niet laten zien in de HTML voor keyboard only users?
+
+Next TDL : 
+
+* 3 UI components opdracht
+
+* Oplossen probleem menu voor keyboard only users. 
+
+* ??
 
 
