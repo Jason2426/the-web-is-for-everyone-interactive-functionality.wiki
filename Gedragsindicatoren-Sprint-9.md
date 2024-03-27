@@ -25,3 +25,12 @@ Mogelijke bewijslast : Oplevering gemaakte project, combinatie ejs js express, w
 Mogelijke bewijslast : Retrospect / Sprint review . Uitleggen aan opdrachtgever waarom ik voor keuzes heb gekozen.
 
 ***
+
+Handig om te weten je mag 12 checkpoints voorselecteren voor het midterm, beste is misschien de checkpoint die in samenwerken staan niet te selecteren.
+
+2.4.2 kan ik inleveren met de wireflow/UML schets en UI component schetsen. 
+
+Dinsdag 2.4.3 en 2.1.3 
+
+Vrijdag : 2.1.2 en 2.3.2 
+
