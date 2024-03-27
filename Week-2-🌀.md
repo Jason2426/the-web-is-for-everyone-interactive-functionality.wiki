@@ -155,6 +155,6 @@ Om te testen of ik semantisch HTML heb geschreven, heb ik mijn site eerst live g
 
 # Analyseer fase 1 
 
-Hoe de f* ga ik dit oplossen? 
+Hoe ga ik het desktop of het mobiele menu niet laten zien in de HTML voor keyboard only users.
 
 
