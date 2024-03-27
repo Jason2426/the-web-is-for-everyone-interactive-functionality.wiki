@@ -26,7 +26,7 @@ Mogelijke bewijslast : Retrospect / Sprint review . Uitleggen aan opdrachtgever 
 
 ***
 
-Handig om te weten je mag 12 checkpoints voorselecteren voor het midterm, beste is misschien de checkpoint die in samenwerken staan niet te selecteren.
+Handig om te weten je mag 12 checkpoints voorselecteren voor het midterm, beste is misschien de checkpoints die in samenwerken staan niet te selecteren.
 
 2.4.2 kan ik inleveren met de wireflow/UML schets en UI component schetsen. 
 
