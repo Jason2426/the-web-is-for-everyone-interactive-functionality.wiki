@@ -10,7 +10,7 @@ Aan het einde van week 1 heb ik een [Week 1 / Reflectie](https://github.com/Jaso
 
 Ik ben van plan om deze doelen op te splitsen in taken en die toe te voegen aan mijn TDL. 
 
-### [Opdracht / Can I use :accessibility: ](https://github.com/Jason2426/the-web-is-for-everyone-interactive-functionality/wiki/Can-I-Use-%E2%80%90-Opdracht)
+### [Opdracht / Can I use :accessibility: ](https://github.com/Jason2426/progressive-enhancement/wiki/Can-I-Use%3F)
 > De opdracht Can I use, analyseren of mijn gebruikte HTML&CSS elementen werken voor alle browsers, zo niet zijn er dan alternatieven voor of kun je dit accepteren en zo laten.
 
 # Bouw fase 1 🌀 
