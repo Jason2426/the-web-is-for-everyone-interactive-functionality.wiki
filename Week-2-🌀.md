@@ -139,22 +139,22 @@ Na de javascript code fix heb ik de desktop navbar gemaakt. De hamburger menu st
 
 # Test fase 1 🌀 
 
-**Verbeteren toegankelijkheid**
+## Verbeteren toegankelijkheid
 
-Na het afmaken van de navbar, het herstructureren van mijn HTML,CSS en het fixen van bugs ben ik gaan testen of je door de site kunt navigeren met alleen keyboard en of de elementen in de juiste volgorde worden geselecteerd. Tijdens het testen ben ik erachter gekomen dat in de HTML mijn mobiele menu en desktop menu beide nog in de HTML staan waardoor die twee keer door de paginas in de menus heen navigeert en daarna pas de rest van de pagina. 
+Na het afmaken van de navbar, het herstructureren van mijn HTML,CSS en het fixen van bugs ben ik gaan testen of je door de site kunt navigeren met alleen keyboard en of de elementen in de juiste volgorde worden geselecteerd. Tijdens het testen ben ik erachter gekomen dat in de HTML mijn mobiele menu en desktop menu beide nog in de HTML staan waardoor die twee keer door de paginas in de menus heen navigeert en daarna pas de rest van de pagina. Hoe ik dit ga oplossen geen idee
 
-Screenreader - Voice over test
-
-W3C validator - Test 
-
+**/ Screenreader - Voice over test functie op MacOS 🗣️**
+Ik heb de screenreader functie van apple gebruikt en getest op mijn website en die functioneert erg goed. Verder geen opmerkingen.
 
 
-Daarnaast heb ik mijn website ook getest met browserstack op de twee meest gebruikte browsers naast Chrome, Safari en Firefox. De site ziet er hetzelfde uit als in Chrome. 
+### Integratie fase 1 🌀 
 
-Tests die ik nog wil doen : Screenreader, W3C validator en Lighthouse voor performance. 
+Om te testen of ik semantisch HTML heb geschreven, heb ik mijn site eerst live gezet aan de hand van [Cyclic](https://www.cyclic.sh/) daarna de W3C validator test gedaan, bekijk hier het resultaat : [W3C result](https://validator.w3.org/nu/?doc=https%3A%2F%2Feasy-ruby-chiton-cap.cyclic.app%2F). Het grootste deel van de warnings gaat over het gebruik van de heading h2-h6 structuur daarnaast warnings over het geven van een alt attribuut aan images maar dit heb ik gelijk opegelost. 
+
+***
 
 # Analyseer fase 1 
 
-Hoe de fuc* ga ik dit oplossen? 
+Hoe de f* ga ik dit oplossen? 
 
 
