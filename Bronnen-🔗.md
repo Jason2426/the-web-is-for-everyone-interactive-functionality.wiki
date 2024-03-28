@@ -24,5 +24,3 @@
 ## [Browserstack 🌐 ](https://www.browserstack.com/)
 > Testen van je site op andere browserss
 
-## [CHATGPT](https://chat.openai.com/)
-
