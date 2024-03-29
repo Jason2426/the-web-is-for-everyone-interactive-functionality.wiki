@@ -188,7 +188,7 @@ Lighthouse test voor beide paginas, mobiel en desktop.
 
 ## Analyseer fase 3 🌀 
 
-Over het algemeen goede scores, voor mobiel zou het nog wat beter kunnen zie hieronder de diagnostics van de Lighthouse test om de website nog beter te laten scoren.
+Over het algemeen goede scores, voor mobiel zou het nog wat beter kunnen zie hieronder de diagnostics van de Lighthouse test om de website nog beter te laten scoren. Wat me trouwens opviel is dat de scores soms verschillen als je de test opnieuw uitvoert. Lighthouse-resultaten kunnen variëren tussen testruns vanwege verschillende factoren, zoals netwerkcondities, serverprestaties, caching, externe afhankelijkheden en updates van de Lighthouse-tool zelf. Deze schommelingen zijn normaal en benadrukken het belang van het overwegen van meerdere testruns en het interpreteren van de resultaten in de juiste context. Dit verklaart dus waarom het verschilt. 
 
 ### Diagnostics for both pages 
 
