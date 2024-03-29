@@ -144,7 +144,7 @@ Na de javascript code fix heb ik de desktop navbar gemaakt. De hamburger menu st
 Na het afmaken van de navbar, het herstructureren van mijn HTML,CSS en het fixen van bugs ben ik gaan testen of je door de site kunt navigeren met alleen keyboard en of de elementen in de juiste volgorde worden geselecteerd. Tijdens het testen ben ik erachter gekomen dat in de HTML mijn mobiele menu en desktop menu beide nog in de HTML staan waardoor die twee keer door de paginas in de menus heen navigeert en daarna pas de rest van de pagina. Hoe ik dit ga oplossen geen idee
 
 **/ Screenreader - Voice over test functie op MacOS 🗣️**
-Ik heb de screenreader functie van apple gebruikt en getest op mijn website en die functioneert erg goed. Verder geen opmerkingen.
+Ik heb de screenreader functie van apple gebruikt en getest op mijn website en die functioneert zo als die moet.
 
 
 ### Integratie fase 1 🌀 
@@ -159,10 +159,11 @@ Hoe kan ik het desktop of het mobiele menu niet laten zien in de HTML voor keybo
 
 Next TDL : 
 
+* Lighthouse test voor beide pagina's
+
 * 3 UI components opdracht
 
 * Oplossen probleem menu voor keyboard only users. 
 
-* ??
 
 
