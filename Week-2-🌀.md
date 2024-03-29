@@ -153,9 +153,7 @@ Om te testen of ik semantisch HTML heb geschreven, heb ik mijn site eerst live g
 
 ***
 
-# Analyseer fase 1 
-
-Hoe kan ik het desktop of het mobiele menu niet laten zien in de HTML voor keyboard only users?
+# Analyseer fase 2 🌀 
 
 Next TDL : 
 
@@ -164,6 +162,34 @@ Next TDL :
 * 3 UI components opdracht
 
 * Oplossen probleem menu voor keyboard only users. 
+
+# Test fase 2 🌀 
+
+Lighthouse test voor beide paginas, mobiel en desktop.
+
+
+> Voorpagina Desktop score
+
+![Screenshot 2024-03-29 at 20 17 25](https://github.com/Jason2426/the-web-is-for-everyone-interactive-functionality/assets/143999883/50cf8142-ffcd-4b61-ba27-0c44464da736)
+
+> Mobiele score 
+
+![Screenshot 2024-03-29 at 20 35 24](https://github.com/Jason2426/the-web-is-for-everyone-interactive-functionality/assets/143999883/8044b3e0-7da2-48dc-ae03-8a00cbef311e)
+
+### Diagnostics for mobile 
+
+* Avoid large layout shifts
+
+* Enable text compression
+
+* Minify CSS ook voor desktop 
+
+
+
+
+
+
+
 
 
 
