@@ -163,6 +163,8 @@ Next TDL :
 
 * Oplossen probleem menu voor keyboard only users. 
 
+***
+
 # Test fase 2 🌀 
 
 Lighthouse test voor beide paginas, mobiel en desktop.
@@ -176,12 +178,28 @@ Lighthouse test voor beide paginas, mobiel en desktop.
 
 ![Screenshot 2024-03-29 at 20 35 24](https://github.com/Jason2426/the-web-is-for-everyone-interactive-functionality/assets/143999883/8044b3e0-7da2-48dc-ae03-8a00cbef311e)
 
-![Screenshot 2024-03-29 at 20 38 43](https://github.com/Jason2426/the-web-is-for-everyone-interactive-functionality/assets/143999883/8d1fe265-13ce-4771-94a1-206526d03e12)
+> Detailpage Desktop score
 
+![Screenshot 2024-03-29 at 20 38 43](https://github.com/Jason2426/the-web-is-for-everyone-interactive-functionality/assets/143999883/8d1fe265-13ce-4771-94a1-206526d03e12)
 
 > Mobile score
 
 ![Screenshot 2024-03-29 at 20 40 23](https://github.com/Jason2426/the-web-is-for-everyone-interactive-functionality/assets/143999883/fa2b0fc0-6d65-457c-8038-e4e8474dbb1d)
+
+## Analyseer fase 3 🌀 
+
+Over het algemeen goede scores, voor mobiel zou het nog wat beter kunnen zie hieronder de diagnostics van de Lighthouse test om de website nog beter te laten scoren.
+
+### Diagnostics for both pages 
+
+* Avoid large layout shifts
+
+* Enable text compression
+
+* Minify CSS ook voor desktop 
+
+***
+
 
 
 
