@@ -208,7 +208,9 @@ Omdat ik eigenlijk niet tevreden was over het ontwerp van de detailpage ben ik e
 
 ## Ontwerp fase 1 🌀 
 
-[Figma / Detailpage Redesign 🆕 ](https://www.figma.com/file/dUhae1ymmo9Kc4cQLDyBlu/REDPERS?type=design&node-id=70%3A194&mode=design&t=EUFL6aTawWrryy8D-1)
+### [Figma / Detailpage Redesign 🆕 ](https://www.figma.com/file/dUhae1ymmo9Kc4cQLDyBlu/REDPERS?type=design&node-id=70%3A194&mode=design&t=EUFL6aTawWrryy8D-1)
+
+
 
 
 
