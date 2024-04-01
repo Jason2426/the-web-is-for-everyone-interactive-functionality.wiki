@@ -36,6 +36,11 @@ Doelen voor week de volgende week 🎯
 
 ## Week 2 :accessibility: 
 
+In week 2 heb ik geprobeerd om de toegankelijkheid van de website te testen en te verbeteren. Ik kwam erachter dat mijn website al redelijk toegankelijk was maar dit nog geoptimaliseerd kon worden, bijvoorbeeld voor keyboard only users en mensen die screenreaders gebruiken. Verder waren er nog een aantal bugs die gefixt moesten worden maar dat heb ik uiteindelijk allemaal snel gefixt. 
+
+Dus over het algemeen ging deze week goed ik liep nergens echt tegenaan waarschijnlijk omdat ik gestructureerd te werk ben gegaan vanaf het begin van de week en ik precies wist wat ik nog moest doen en wilde doen. Ik heb onder andere mijn gestelde doelen voor deze week allemaal behaald en meer. 
+
+
 ***
 
 ## Week 3 🏁 
