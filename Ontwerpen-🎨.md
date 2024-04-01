@@ -12,3 +12,7 @@ Hier staan alle ontwerpen, wireflows, sitemaps, breakdownschetsen en figma desig
 ***
 
 ## [Figma design 🖥️ ](https://www.figma.com/file/dUhae1ymmo9Kc4cQLDyBlu/REDPERS?type=design&node-id=0%3A1&mode=design&t=GAe9R5KHqa6ORvxn-1)
+
+*** 
+
+## [Progressive Enhancement / Schetsen](https://github.com/Jason2426/progressive-enhancement/wiki/Create-3-UI-components-with-Progressive-Enhancement)
