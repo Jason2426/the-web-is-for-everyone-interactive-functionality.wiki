@@ -200,7 +200,16 @@ Over het algemeen goede scores, voor mobiel zou het nog wat beter kunnen zie hie
 
 ***
 
-# Bouw fase 2
+# [Progressive Enhancement Opdracht ♿ ♿ 🚲](https://github.com/Jason2426/progressive-enhancement/wiki/Create-3-UI-components-with-Progressive-Enhancement)
+
+# Analyseer fase 4 🌀 
+
+Omdat ik eigenlijk niet tevreden was over het ontwerp van de detailpage ben ik er een nieuw design voor gaan maken en bouwen. Ik merkte dat de layout veel beter kon door kleine aanpassingen te doen kwa indeling en merkte ook dat het handig zou zijn om een paar knoppen met functionaliteiten toe te voegen. Bijvoorbeeld een knop om het artikel te kunnen delen, liken of eventueel te luisteren, wat erg goed zou zijn voor de toegankelijkheid van de website. Zie in de volgende fase mijn designs in Figma. 
+
+## Ontwerp fase 1 🌀 
+
+[Figma / Detailpage Redesign 🆕 ](https://www.figma.com/file/dUhae1ymmo9Kc4cQLDyBlu/REDPERS?type=design&node-id=70%3A194&mode=design&t=EUFL6aTawWrryy8D-1)
+
 
 
 
