@@ -15,4 +15,4 @@ Hier staan alle ontwerpen, wireflows, sitemaps, breakdownschetsen en figma desig
 
 *** 
 
-## [Progressive Enhancement / Schetsen](https://github.com/Jason2426/progressive-enhancement/wiki/Create-3-UI-components-with-Progressive-Enhancement)
+## [Progressive Enhancement / Schetsen ✏️ ](https://github.com/Jason2426/progressive-enhancement/wiki/Create-3-UI-components-with-Progressive-Enhancement)
