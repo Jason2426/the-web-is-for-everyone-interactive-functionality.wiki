@@ -218,9 +218,59 @@ Mobile first design >
 
 Mobile first bouwen / PE 
 
-HTML first
-```html 
+HTML first, al veel beter gestructureerd als de oude versie. 
 
+```html 
+<section class="post">
+
+                    <h2> <%- post[0].title.rendered %> </h2>
+
+                    <section class="metadata">
+                        <img src="<% if (post[0].avatar /* auteurs hebben nog geen foto maar misschien voor later */) { %>
+                            <%= post[0].avatar  %>
+                          <% } else { %>
+                            /images/profile-placeholder.png
+                      <% } %>" alt="Foto van auteur" class="author-img" width="15%">
+                        <div class="metatext">
+                            <p class="author">
+                                <%= post[0].yoast_head_json.author %>
+                            </p>
+                            <p class="category">
+                                Categorie van Artikel
+                            </p>
+                        </div>
+                    </section>
+
+                    <section class="main-img">
+                        <img src="<%= post[0].jetpack_featured_media_url %>" class="main-article-img" alt="">
+                    </section>
+
+                    <section class="actionbar">
+                        <button class="share-button">Share</button>
+                        <button class="listen-button">Listen</button>
+                        <button class="like-button">Like</button>
+                        <time>
+                            <%= new Date(post[0].date_gmt).getDate() %>
+                                <%= new Date(post[0].date_gmt).getMonth() %> ,
+                                    <%= new Date(post[0].date_gmt).getFullYear() %>
+                        </time>
+                    </section>
+
+                    <section class="est-read-time">
+                        <p class="est_read_time">Geschatte leestijd : <%=
+                                post[0].yoast_head_json.twitter_misc["Geschatte leestijd"] %>
+                    </section>
+
+                    <section class="article-content">
+                        <strong class="content-excerpt">
+                            <%- post[0].excerpt.rendered %>
+                        </strong>
+                        <p class="actual-content">
+                            <%- post[0].content.rendered %>
+                        </p>
+                    </section>
+
+                </section>
 ```
 
 
