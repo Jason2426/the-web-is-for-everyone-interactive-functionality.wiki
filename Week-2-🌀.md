@@ -206,7 +206,7 @@ Over het algemeen goede scores, voor mobiel zou het nog wat beter kunnen zie hie
 
 # Analyseer fase 4 🌀 
 
-Omdat ik eigenlijk niet tevreden was over het ontwerp van de detailpage ben ik er een nieuw design voor gaan maken en bouwen. Ik merkte dat de layout veel beter kon door kleine aanpassingen te doen kwa indeling en merkte ook dat het handig zou zijn om een paar knoppen met functionaliteiten toe te voegen. Bijvoorbeeld een knop om het artikel te kunnen delen, liken of eventueel te luisteren, wat erg goed zou zijn voor de toegankelijkheid van de website. Zie in de volgende fase mijn designs in Figma. 
+Omdat ik eigenlijk niet tevreden was over het ontwerp van de detailpage ben ik er een nieuw design voor gaan maken en bouwen. Ik merkte dat de layout veel beter kon door kleine aanpassingen te doen kwa indeling en merkte ook dat het handig zou zijn om een paar knoppen met functionaliteiten toe te voegen. Bijvoorbeeld een knop om het artikel te kunnen delen, liken of eventueel te luisteren, wat goed zou zijn voor de toegankelijkheid van de website. Zie in de volgende fase mijn designs in Figma. 
 
 ## Ontwerp fase 1 🌀 
 
