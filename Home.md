@@ -1,4 +1,4 @@
-# Sprint 9️⃣ docu 
+# Sprint 9️⃣
 > Het doel van deze sprint is te leren hoe je een interactieve website kan ontwerpen en maken die voor iedereen toegankelijk is.
 
 # [Week 1 🌀 ](https://github.com/Jason2426/the-web-is-for-everyone-interactive-functionality/wiki/Week-1-%F0%9F%8C%80)
