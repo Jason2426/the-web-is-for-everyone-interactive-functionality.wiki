@@ -19,6 +19,8 @@
 
 ## [TabIndex](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/tabindex?retiredLocale=nl)
 
+## [@supports](https://developer.mozilla.org/en-US/docs/Web/CSS/@supports)
+
 # Others ⭕ 
 
 ## [Browserstack 🌐 ](https://www.browserstack.com/)
