@@ -40,6 +40,7 @@ Doelen voor week de volgende week 🎯
 Week 2 ging prima omdat ik gestructureerd te werk ben gegaan en doelen heb gesteld. Ik heb deze week geprobeerd om de toegankelijkheid van de website te optimaliseren door verschillende tests uit te voeren en mijn geschreven HTML & CSS aan te passen. Daarnaast waren er nog een aantal bugs maar die heb ik gelukkig snel kunnen oplossen. PE toegepast : Mobile first en @supports rule. Ook een redesign gemaakt voor de detailpage omdat ik merkte dat dit veel beter en toegankelijker kon. 
 
 **Wat ging er minder?**
+
 Tijdens het testen voor keyboard only users kwam ik erachter dat er door beide menu's (mobiel en desktop) genavigeerd word terwijl dit niet de bedoeling moet zijn, ik heb het geprobeerd te fixen maar dat was helaas niet gelukt. Verder had ik deze week willen proberen om de categorie pagina's te maken maar daar ben ik helaas niet aan toegekomen doordat ik nog bugs moest fixen, navigatiebar wilde maken voor desktop en mobiel, de toegankelijkheid van de website die ik had wilde optimaliseren, verschillende tests wilde uitvoeren en een redesign wilde maken en bouwen voor de detailpage.  
 
 Daarnaast schommelde mijn motivatie af en toe, waarschijnlijk omdat ik nogsteeds in mijn gedachten heb om te stoppen of veranderen van opleiding. Ik mis het school gevoel en vind dat er te veel vrijheid is, hiermee bedoel ik dat iedereen zelf dus bepaald hoe snel en hoeveel die wilt en kan leren, wat niet slecht is maar het heeft zijn nadelen.
