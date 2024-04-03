@@ -210,9 +210,18 @@ Omdat ik eigenlijk niet tevreden was over het ontwerp van de detailpage ben ik e
 
 ## Ontwerp fase 1 🌀 
 
-Mobile first design >
+* Mobile first design 
+
+* Auteur word beter uitgelicht 
+
+* Verbeterde indeling
+
+* Extra functionaliteiten zoals de luister en deel knop. 
 
 ### [Figma / Detailpage Redesign 🆕 ](https://www.figma.com/file/dUhae1ymmo9Kc4cQLDyBlu/REDPERS?type=design&node-id=70%3A194&mode=design&t=EUFL6aTawWrryy8D-1)
+
+<img src="https://github.com/Jason2426/the-web-is-for-everyone-interactive-functionality/assets/143999883/4a0cd758-195c-4fbd-b2ff-6d16451aac13" data-canonical-src="https://gyazo.com/eb5c5741b6a9a16c692170a41a49c858.png" width="500" height="450" />
+
 
 # Bouw fase 2 🌀 
 
