@@ -14,7 +14,7 @@ Het begin van week 1 was even strugglen, ik merkte dat er nog veel gedaan moest 
 
 **Wat ging er goed?**
 
-Voor mijn gevoel ging het herstructureren van mijn HTML en CSS redelijk vloeiend en soepel. Ik heb mijn HTML & CSS dusdanig kunnen structureren en duidelijker kunnen maken. Ik ben ook zeer tevreden dat ik dit heb gedaan want dit gaf mij een soort opgelucht gevoel en wat motivatie om weer verder te werken. Wat ik voorgaande projecten niet heb gedaan is een To Do list gebruiken voor het bouwen, het opsplitsen van kleine taken zodat ik een duidelijk overzicht heb van wat mij te doen staat. Dit heb ik in week 1 dus voor het eerst gebruikt en werkt voor mij fijn want het geeft mij een duidelijk overzicht en een gevoel dat ik gestructureerd bezig ben.
+Voor mijn gevoel ging het herstructureren van mijn HTML en CSS redelijk vloeiend. Ik heb mijn HTML & CSS dusdanig kunnen structureren en duidelijker kunnen maken. Ik ben ook zeer tevreden dat ik dit heb gedaan want dit gaf mij een soort opgelucht gevoel en wat motivatie om weer verder te werken. Wat ik voorgaande projecten niet heb gedaan is een To Do list gebruiken voor het bouwen, het opsplitsen van kleine taken zodat ik een duidelijk overzicht heb van wat mij te doen staat. Dit heb ik in week 1 dus voor het eerst gebruikt en werkt voor mij fijn want het geeft mij een duidelijk overzicht en een gevoel dat ik gestructureerd bezig ben.
 
 **Wat ging er minder?** 
 
