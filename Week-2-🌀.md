@@ -218,7 +218,7 @@ Mobile first design >
 
 Mobile first bouwen / PE 
 
-HTML first, al veel beter gestructureerd als de oude versie. 
+HTML first, al veel beter gestructureerd als de [Oude HTML](https://github.com/Jason2426/the-web-is-for-everyone-interactive-functionality/blob/main/Old_code/Old_Detailpage_h.html). 
 
 ```html 
 <section class="post">
