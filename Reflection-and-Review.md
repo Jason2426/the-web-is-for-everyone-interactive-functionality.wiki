@@ -26,11 +26,11 @@ Het herstructureren van mijn HTML & CSS had ik kunnen voorkomen door wat meer ti
 
 Doelen voor week de volgende week 🎯 
 
-* Bug fixes, HTML & CSS herstructureren en Javascript code optimaliseren. 
+* Bugs fixen (Link kopieer knop en Hamburger menu). 
 
 * Navigatiebar voor desktop ontwerpen en realiseren (Tip van Cyd : Desktop first)
 
-* De toegankelijkheid van de website optimaliseren door te testen (Browserstack, Lighthouse en W3C Validator)
+* De toegankelijkheid van de website optimaliseren door te testen (Browserstack, Lighthouse en W3C Validator) en HTML & CSS aan te passen
 
 ***
 
