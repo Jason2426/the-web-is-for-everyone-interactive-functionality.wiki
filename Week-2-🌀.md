@@ -2,11 +2,11 @@
 
 Aan het einde van week 1 heb ik een [Week 1 / Reflectie](https://github.com/Jason2426/the-web-is-for-everyone-interactive-functionality/wiki/Reflection-and-Review#week-1-) geschreven over hoe ik vond dat het ging maar ook heb ik een aantal doelen gesteld voor het begin van deze week: 
 
-* Bug fixes, HTML & CSS herstructureren en Javascript code optimaliseren. 
+* Bugs fixen (Link kopieer knop en Hamburger menu).
 
 * Navigatiebar voor desktop realiseren (Tip van Cyd : Desktop first)
 
-* De toegankelijkheid van de website optimaliseren (Door semantisch HTML te schrijven en te testen met Browserstack, Lighthouse en W3C Validator)
+* De toegankelijkheid van de website optimaliseren door te testen (Browserstack, Lighthouse en W3C Validator) en HTML & CSS aan te passen
 
 Ik ben van plan om deze doelen op te splitsen in taken en die toe te voegen aan mijn TDL. 
 
