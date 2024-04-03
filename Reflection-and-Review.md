@@ -41,7 +41,7 @@ Week 2 ging prima omdat ik gestructureerd te werk ben gegaan en doelen heb geste
 **Wat ging er minder?**
 Tijdens het testen voor keyboard only users kwam ik erachter dat er door beide menu's (mobiel en desktop) genavigeerd word terwijl dit niet de bedoeling moet zijn, ik heb het geprobeerd te fixen maar dat was helaas niet gelukt. Verder had ik deze week willen proberen om de categorie pagina's te maken maar daar ben ik helaas niet aan toegekomen doordat ik nog bugs moest fixen, navigatiebar wilde maken voor desktop en mobiel, de toegankelijkheid van de website die ik had wilde optimaliseren, verschillende tests wilde uitvoeren en een redesign wilde maken en bouwen voor de detailpage.  
 
-Daarnaast schommelde mijn motivatie af en toe, waarschijnlijk omdat ik nogsteeds in mijn gedachten heb om te stoppen of veranderen van opleiding. Ik mis het school gevoel en vind dat er te veel vrijheid is, hiermee bedoel ik dat iedereen zelf dus bepaald hoe snel en hoeveel die wilt en kan leren, wat niet slecht is maar het heeft zijn nadelen.  
+Daarnaast schommelde mijn motivatie af en toe, waarschijnlijk omdat ik nogsteeds in mijn gedachten heb om te stoppen of veranderen van opleiding. Ik mis het school gevoel en vind dat er te veel vrijheid is, hiermee bedoel ik dat iedereen zelf dus bepaald hoe snel en hoeveel die wilt en kan leren, wat niet slecht is maar het heeft zijn nadelen.
 
 Dit had ik opzich kunnen voorkomen door in de eerste week wat meer aandacht te besteden aan het schrijven van de eerste HTML & CSS en ook tegelijkertijd de toegankelijkheid ervan. Aan het begin van de week was ik dus nog bezig met het fixen van bugs en het herstructureren en dat heeft wat tijd gekost. 
 
