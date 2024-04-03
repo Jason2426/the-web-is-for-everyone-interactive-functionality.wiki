@@ -273,7 +273,40 @@ HTML first, al veel beter gestructureerd als de [Oude HTML](https://github.com/J
                 </section>
 ```
 
+Progressive enhancement / Feature detection om te checken of bepaalde properties gesupport worden als dit zo is werken de properties. 
 
+```css 
+/* Fallback style*/
+.post {
+    display: block;
+}
+
+@supports(display: flex) and (flex-direction: column) {
+    .post {
+        display: flex;
+        flex-direction: column;
+    }
+}
+```
+
+```css 
+
+/* Fallback style */
+h2 {
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+@supports (font-size: clamp(0px, 0px, 0px)) and (padding-inline: calc(1% + .1em)) {
+    h2 {
+        text-align: center;
+        font-size: clamp(2em, 4rem, 3vw);
+        /* For responsiveness */
+        padding-inline: calc(2% + .3em);
+    }
+}
+
+```
 
 
 
