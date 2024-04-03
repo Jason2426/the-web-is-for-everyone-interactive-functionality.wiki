@@ -282,7 +282,7 @@ HTML first, al veel beter gestructureerd als de [Oude HTML](https://github.com/J
                 </section>
 ```
 
-Progressive enhancement / Feature detection om te checken of bepaalde properties gesupport worden als dit zo is werken de properties zo niet word de 'Fallback style' uitgevoerd. Ik heb het @supports element toegepast op al mijn styling classes voor de detailpage / redesign maar nog niet voor de andere paginas. Zie hieronder wat voorbeelden van de CSS met fallback styles. 
+Progressive enhancement / Feature detection om te checken of bepaalde properties gesupport worden als dit zo is werken de properties zo niet word de 'Fallback style' uitgevoerd. Ik heb het @supports element toegepast op al mijn styling classes voor de detailpage / redesign en ook voor de andere pagina's (aparte stylesheets). Zie hieronder wat voorbeelden van de CSS met fallback styles. 
 
 ```css 
 /* Fallback style*/
