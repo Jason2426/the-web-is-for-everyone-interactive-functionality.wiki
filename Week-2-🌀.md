@@ -161,7 +161,7 @@ Next TDL :
 
 * 3 UI components opdracht
 
-* Oplossen probleem menu voor keyboard only users. 
+* Detailpage redesign / nog niet tevreden met het oude
 
 ***
 
