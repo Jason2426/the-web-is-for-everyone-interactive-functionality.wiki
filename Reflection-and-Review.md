@@ -43,8 +43,4 @@ Dus over het algemeen ging deze week goed ik liep nergens echt tegenaan waarschi
 
 ***
 
-## Week 3 🏁 
-
-***
-
-## Sprint 9 (algemene) reflectie 🪞 
+## Sprint 9 (algemeen) reflectie 🪞 
