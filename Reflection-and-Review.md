@@ -32,6 +32,7 @@ Doelen voor week de volgende week 🎯
 
 * De toegankelijkheid van de website optimaliseren door te testen (Browserstack, Lighthouse en W3C Validator) en HTML & CSS aan te passen
 
+
 ***
 
 ## Week 2 :accessibility: 
