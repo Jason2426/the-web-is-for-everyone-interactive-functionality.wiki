@@ -141,15 +141,15 @@ Na de javascript code fix heb ik de desktop navbar gemaakt. De hamburger menu st
 
 ## Verbeteren toegankelijkheid
 
-Na het afmaken van de navbar, het herstructureren van mijn HTML,CSS en het fixen van bugs ben ik gaan testen of je door de site kunt navigeren met alleen keyboard en of de elementen in de juiste volgorde worden geselecteerd. Tijdens het testen ben ik erachter gekomen dat in de HTML mijn mobiele menu en desktop menu beide nog in de HTML staan waardoor die twee keer door de paginas in de menus heen navigeert en daarna pas de rest van de pagina. Hoe ik dit ga oplossen geen idee
+Na het afmaken van de navbar, het herstructureren van mijn HTML,CSS en het fixen van bugs ben ik gaan testen of je door de site kunt navigeren met alleen keyboard en of de elementen in de juiste volgorde worden geselecteerd. Tijdens het testen ben ik erachter gekomen dat in de HTML mijn mobiele menu en desktop menu beide nog in de HTML staan waardoor die twee keer door de paginas in de menus heen navigeert en daarna pas de rest van de pagina. Hoe ik dit ga oplossen? ? 
 
 **/ Screenreader - Voice over test functie op MacOS 🗣️**
-Ik heb de screenreader functie van apple gebruikt en getest op mijn website en die functioneert zo als die moet.
+Ik heb de screenreader functie van apple gebruikt en getest op mijn website en die functioneert goed.
 
 
 ### Integratie fase 1 🌀 
 
-Om te testen of ik semantisch HTML heb geschreven, heb ik mijn site eerst live gezet aan de hand van [Cyclic](https://www.cyclic.sh/) daarna de W3C validator test gedaan, bekijk hier het resultaat : [W3C result](https://validator.w3.org/nu/?doc=https%3A%2F%2Feasy-ruby-chiton-cap.cyclic.app%2F). Het grootste deel van de warnings gaat over het gebruik van de heading h2-h6 structuur daarnaast warnings over het geven van een alt attribuut aan images maar dit heb ik gelijk opegelost. 
+Om te testen of ik semantisch HTML heb geschreven, heb ik mijn site eerst live gezet aan de hand van [Cyclic](https://www.cyclic.sh/) daarna de W3C validator test gedaan, bekijk hier het resultaat : [W3C result](https://validator.w3.org/nu/?doc=https%3A%2F%2Feasy-ruby-chiton-cap.cyclic.app%2F). Het grootste deel van de warnings gaat over het gebruik van de heading h2-h6 structuur daarnaast warnings over het geven van een alt attribuut aan images maar dit heb ik gelijk opgelost. 
 
 ***
 
