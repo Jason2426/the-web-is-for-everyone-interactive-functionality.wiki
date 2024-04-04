@@ -216,7 +216,7 @@ Omdat ik eigenlijk niet tevreden was over het ontwerp van de detailpage ben ik e
 
 * Verbeterde indeling
 
-* Extra functionaliteiten zoals de luister en deel knop. 
+* Extra functionaliteiten zoals de deel, luister en like knop. (Ontwerp idee voor volgende sprint)
 
 ### [Figma / Detailpage Redesign 🆕 ](https://www.figma.com/file/dUhae1ymmo9Kc4cQLDyBlu/REDPERS?type=design&node-id=70%3A194&mode=design&t=EUFL6aTawWrryy8D-1)
 
