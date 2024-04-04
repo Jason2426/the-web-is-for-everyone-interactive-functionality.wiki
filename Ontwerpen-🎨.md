@@ -11,8 +11,14 @@ Hier staan alle ontwerpen, wireflows, sitemaps, breakdownschetsen en figma desig
 
 ***
 
-## [Figma design 🖥️ ](https://www.figma.com/file/dUhae1ymmo9Kc4cQLDyBlu/REDPERS?type=design&node-id=0%3A1&mode=design&t=GAe9R5KHqa6ORvxn-1)
+## [Figma design 1 ](https://www.figma.com/file/dUhae1ymmo9Kc4cQLDyBlu/REDPERS?type=design&node-id=0%3A1&mode=design&t=GAe9R5KHqa6ORvxn-1)
+> 
 
 *** 
 
 ## [Progressive Enhancement / Schetsen ✏️ ](https://github.com/Jason2426/progressive-enhancement/wiki/Create-3-UI-components-with-Progressive-Enhancement)
+
+***
+
+## [Ontwerp fase 1 / Week 2 ](https://github.com/Jason2426/the-web-is-for-everyone-interactive-functionality/wiki/Week-2-%F0%9F%8C%80#ontwerp-fase-1-)
+> Detailpage Redesign / Mobile First
