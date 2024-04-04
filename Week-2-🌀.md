@@ -282,8 +282,8 @@ HTML first, gelet op het schrijven van semantisch HTML wat iets simpels is maar 
                 </section>
 ```
 
-### @supports rule 
-Progressive enhancement / Feature detection om te checken of bepaalde properties gesupport worden als dit zo is werken de properties zo niet word de 'Fallback style' uitgevoerd. Ik heb het @supports element toegepast op al mijn styling classes voor de detailpage / redesign en ook voor de andere pagina's (aparte stylesheets). Zie hieronder wat voorbeelden van de CSS met fallback styles. 
+### @Supports rule 
+Progressive enhancement / Feature detection om te checken of bepaalde properties gesupport worden als dit zo is werken de properties zo niet word de 'Fallback style' uitgevoerd. Dit zorgt voor een betere gebruikerservaring, omdat oudere browsers nog steeds een bruikbare versie van de website zullen zien, wel zou ik dit nog uitgebreider kunnen doen door meer onderzoek te doen naar fallback styles voor de oudere browsers maar dit is in ieder geval een goed begin en ik zal dit ook doen voor mijn aankomende projecten. Ik heb het @supports element toegepast op al mijn styling classes voor de detailpage / redesign en ook voor de andere pagina's (aparte stylesheets). Zie hieronder wat voorbeelden van mijn CSS met de @Supports rule en eventuele fallback styles. 
 
 ```css 
 /* Fallback style*/
