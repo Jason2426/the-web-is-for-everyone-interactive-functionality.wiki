@@ -11,12 +11,13 @@ Hier staan alle ontwerpen, wireflows, sitemaps, breakdownschetsen en figma desig
 
 ***
 
-## [Wireflow voor Userstory interactie](https://www.figma.com/file/dUhae1ymmo9Kc4cQLDyBlu/REDPERS?type=design&node-id=0%3A1&mode=design&t=GAe9R5KHqa6ORvxn-1)
+## [Wireflow voor Userstory interactie in Figma](https://www.figma.com/file/dUhae1ymmo9Kc4cQLDyBlu/REDPERS?type=design&node-id=0%3A1&mode=design&t=GAe9R5KHqa6ORvxn-1)
 > 
 
 *** 
 
 ## [Progressive Enhancement / Schetsen ✏️ ](https://github.com/Jason2426/progressive-enhancement/wiki/Create-3-UI-components-with-Progressive-Enhancement)
+> 3 UI Components schetsen. 
 
 ***
 
