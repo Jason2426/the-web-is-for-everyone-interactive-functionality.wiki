@@ -227,7 +227,7 @@ Omdat ik eigenlijk niet tevreden was over het ontwerp van de detailpage ben ik e
 
 Mobile first bouwen / PE 
 
-HTML first, al veel beter gestructureerd als de [Oude HTML](https://github.com/Jason2426/the-web-is-for-everyone-interactive-functionality/blob/main/Old_code/Old_Detailpage_h.html). 
+HTML first, gelet op het schrijven van semantisch HTML wat iets simpels is maar ook belangrijk zodat het duidelijker voor de browser is waar een deel van de pagina over gaat en daarnaast maak je de website tegelijkertijd ook toegankelijker voor mensen met aandoeningen. Al veel beter gestructureerd als de [Oude HTML](https://github.com/Jason2426/the-web-is-for-everyone-interactive-functionality/blob/main/Old_code/Old_Detailpage_h.html). 
 
 ```html 
 <section class="post">
