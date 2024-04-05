@@ -1,4 +1,4 @@
-Dit zijn de aangeboden principes en conventies uit sprint 7, 8 en 9 die ik heb toegepast in verschillende sprints. In welke sprints ik ze heb toegepast staat in de beschrijving ervan.
+Dit zijn de aangeboden principes en conventies uit sprint 7, 8 en 9 die ik heb toegepast in verschillende sprints. In welke sprints ik ze heb toegepast staat in de beschrijving ervan dus de principes die in dezelfde sprint zijn toegepast heb ik gecombineerd.
 
 ### [Progressive Enhancement / Mobile first]()
 > Ook een principe wat ik vanaf sprint 7 altijd heb aangehouden voor het ontwerpen en bouwen van alles. Progressive Enhancement is een aangeboden principe uit sprint 9 maar Mobile first valt daar ook onder. Toegepast in sprint 7-8-9
