@@ -50,3 +50,7 @@ Het herstructureren van en toegankelijk maken had ik opzich kunnen voorkomen doo
 ***
 
 ## Sprint 9 reflectie (algemeen)🪞 
+
+Sprint 9 over het algemeen ging goed, ik heb met NodeJS EJS een toegankelijke website kunnen maken en ook getest, dit was een van mijn doelen aan het begin van de sprint. Verder heb ik aan het einde van week 2 dus een redesign gemaakt voor de detailpagina met ontworpen functies die ik misschien de volgende sprint zou kunnen uitwerken wat best leuk is, ik heb namelijk na wat onderzoek een aantal knoppen aan de detailpagina toegevoegd met verschillende functionaliteiten die het publiek van RedPers kunnen vergroten. Ik ben blij dat ik dit idee heb ontworpen en hopelijk zou ik dit in de volgende sprint kunnen uitwerken. 
+
+In sprint 7 en 8 heb ik dus meer aandacht besteed aan het ophalen van data uit de API en in sprint 9 heb ik de toegankelijkheid van de website geoptimaliseerd. Ik had wel meer tijd willen besteden aan het leren van Node, ejs en express maar vond het voor toen even goed genoeg en merkte dat ik niet teveel nieuwe dingen wilde leren omdat dit misschien ten koste zou gaan van wat ik al wist. 
