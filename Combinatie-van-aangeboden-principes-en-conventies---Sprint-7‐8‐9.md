@@ -1,4 +1,3 @@
-Combinatie van aangeboden principes en conventies 
 
 ### [Mobile First]()
 > Ook een principe wat ik vanaf sprint 7 altijd heb aangehouden voor het ontwerpen en bouwen.
