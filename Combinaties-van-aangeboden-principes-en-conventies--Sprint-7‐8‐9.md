@@ -6,6 +6,9 @@ Dit zijn de aangeboden principes en conventies uit sprint 7, 8 en 9 die ik heb t
 ### [Filteren en Sorteren](https://github.com/Jason2426/the-web-is-for-everyone-interactive-functionality/blob/ab5097dd037427cf597fa2250271a1509256f8a5/server.js#L30-L33)
 > Voorbeeld principe Filteren en Sorteren uit sprint 7. Toegepast in sprint 7-8-9
 
+### [User generated Content](https://github.com/Jesse-Kramer/connect-your-tribe-squad-page/blob/dedb7c95937272af4dfc10aa8859ea6036d64bbd/server.js#L88-L117)
+> Voorbeeld van UGC, een principe uit sprint 7. Toegepast in sprint 7 helaas niet in 8 en 9 wat ik wel graag had willen doen. 
+
 ### [Server rendering en Templating](https://github.com/Jason2426/the-web-is-for-everyone-interactive-functionality/blob/ab5097dd037427cf597fa2250271a1509256f8a5/views/post.ejs#L13-L100)
 > Voorbeeld Server rendering en Templating. Principe uit sprint 8, toegepast in sprint 8 en 9.
 
@@ -17,5 +20,6 @@ Dit zijn de aangeboden principes en conventies uit sprint 7, 8 en 9 die ik heb t
 
 ### [Progressive Enhancement / Feature detection](https://github.com/Jason2426/the-web-is-for-everyone-interactive-functionality/wiki/Week-2-%F0%9F%8C%80#supports-rule)
 > Voorbeeld Progressive Enhancement, uit sprint 9. Toegepast in sprint 9. @Supports rule eerst zorgen dat de website toegankelijk is voor oudere browsers en daarna pas voor nieuwere browsers met recentelijke features. 
+
 
 
