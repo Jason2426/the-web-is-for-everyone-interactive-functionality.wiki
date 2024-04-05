@@ -45,7 +45,7 @@ Tijdens het testen voor keyboard only users kwam ik erachter dat er door beide m
 
 Daarnaast schommelde mijn motivatie af en toe, waarschijnlijk omdat ik nogsteeds in mijn gedachten heb om te stoppen of veranderen van opleiding. Ik mis het school gevoel en vind dat er te veel vrijheid is, hiermee bedoel ik dat iedereen zelf dus bepaald hoe snel en hoeveel die wilt en kan leren, wat niet slecht is maar het heeft zijn nadelen.
 
-Dit had ik opzich kunnen voorkomen door in de eerste week wat meer aandacht te besteden aan het schrijven van de eerste HTML & CSS en ook tegelijkertijd de toegankelijkheid ervan. Aan het begin van de week was ik dus nog bezig met het fixen van bugs en het herstructureren en dat heeft wat tijd gekost. 
+Het herstructureren van en toegankelijk maken had ik opzich kunnen voorkomen door in de eerste week wat meer aandacht te besteden aan het schrijven van de eerste HTML & CSS en ook tegelijkertijd de toegankelijkheid ervan. Aan het begin van de week was ik dus nog bezig met het fixen van bugs en het herstructureren. 
 
 ***
 
