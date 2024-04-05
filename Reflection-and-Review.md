@@ -52,3 +52,5 @@ Het herstructureren van en toegankelijk maken had ik opzich kunnen voorkomen doo
 ## Sprint 9 reflectie (algemeen)🪞 
 
 Sprint 9 over het algemeen ging redelijk, ik heb met NodeJS EJS een, gebruiksvriendelijke en toegankelijke website kunnen maken en voor de toegankelijkheid heb ik meerdere tests kunnen uitvoeren als voor voorgaande projecten. Daarnaast heb ik aan het einde van de sprint nog een detailpage redesign gedaan met een aantal functionele knoppen die het publiek van RedPers zou kunnen vergroten en kunnen helpen zoals een Deel knop, luister knop en een like knop maar helaas heb ik deze nog niet werkend gekregen met User Generated Content. Ik heb het hier even over gehad met Krijn en hopelijk kan ik de knoppen bouwen met User Generated Content in de aankomende sprint om te laten zien dat ik dit beheers. 
+
+User generated content was natuurlijk een onderdeel van de sprint wat het jammer maakt dat ik dit niet heb kunnen toepassen maar gelukkig heb ik in sprint 7 voor de squad page dit al wel gebruikt.
