@@ -125,7 +125,7 @@ To Do List aangepast :
 
 # Bouw fase 3 🌀 
 
-Voorbeeld POST/PATCH van Justus : [Link](https://github.com/ju5tu5/the-web-is-for-everyone-interactive-functionality)*Niet gebruikt*
+Voorbeeld POST/PATCH van Justus : [Link](https://github.com/ju5tu5/the-web-is-for-everyone-interactive-functionality)*Niet gebruikt want iets te complex zou t wel kunnen toepassen*
 
 Zie hieronder de HTML voor de link button en klik op deze [link](https://github.com/Jason2426/the-web-is-for-everyone-interactive-functionality/blob/67c70725459a4ee96d349faceb3e8969db381d12/public/script/script.js#L1-L26) voor de Javascript code van de button
 ``` html
