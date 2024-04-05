@@ -3,11 +3,17 @@
 > Ook een principe wat ik vanaf sprint 7 altijd heb aangehouden voor het ontwerpen en bouwen.
 
 ### [Filteren en Sorteren](https://github.com/Jason2426/the-web-is-for-everyone-interactive-functionality/blob/ab5097dd037427cf597fa2250271a1509256f8a5/server.js#L30-L33)
-> Voorbeeld principe Filteren en Sorteren uit sprint 9, ook in sprint 8 gedaan.
-
-### [Progressive Enhancement](https://github.com/Jason2426/the-web-is-for-everyone-interactive-functionality/wiki/Week-2-%F0%9F%8C%80#supports-rule)
-> Voorbeeld Progressive Enhancement sprint 9, @Supports rule eerst zorgen dat de website toegankelijk is voor oudere browsers en daarna pas voor nieuwere browsers met recentelijke features. 
+> Voorbeeld principe Filteren en Sorteren uit sprint 7. Toegepast in sprint 7-8-9
 
 ### [Server rendering en Templating](https://github.com/Jason2426/the-web-is-for-everyone-interactive-functionality/blob/ab5097dd037427cf597fa2250271a1509256f8a5/views/post.ejs#L13-L100)
-> Voorbeeld Server rendering en Templating uit sprint 8. Toegepast in sprint 9
+> Voorbeeld Server rendering en Templating. Principe uit sprint 8, toegepast in sprint 8 en 9.
+
+### [Code Refactoring Node](https://github.com/Jesse-Kramer/the-web-is-for-everyone-interactive-functionality/blob/main/server.js#L8-L31)
+> Voorbeeld van mijn code en hoe ik bijvoorbeeld URL variables heb aangemaakt voor een betere structuur. Principe uit sprint 8, toegepast in sprint 8 en 9.
+
+### [UI states](https://github.com/Jason2426/the-web-is-for-everyone-interactive-functionality/wiki/Week-1-%F0%9F%8C%80#ontwerp-fase-2-)
+> Voorbeeld van UI states ontwerp van Userstory interactie, voor goede feedback. Principe uit sprint 9, toegepast in sprint 9.
+
+### [Progressive Enhancement / Feature detection](https://github.com/Jason2426/the-web-is-for-everyone-interactive-functionality/wiki/Week-2-%F0%9F%8C%80#supports-rule)
+> Voorbeeld Progressive Enhancement, uit sprint 9. Toegepast in sprint 9. @Supports rule eerst zorgen dat de website toegankelijk is voor oudere browsers en daarna pas voor nieuwere browsers met recentelijke features. 
 
