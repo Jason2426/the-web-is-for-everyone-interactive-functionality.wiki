@@ -1,7 +1,7 @@
 Dit zijn de aangeboden principes en conventies uit sprint 7, 8 en 9 die ik heb toegepast in verschillende sprints. In welke sprints ik ze heb toegepast staat in de beschrijving ervan.
 
-### [Mobile First]()
-> Ook een principe wat ik vanaf sprint 7 altijd heb aangehouden voor het ontwerpen en bouwen van alles.
+### [Progressive Enhancement / Mobile first]()
+> Ook een principe wat ik vanaf sprint 7 altijd heb aangehouden voor het ontwerpen en bouwen van alles. Progressive Enhancement is een aangeboden principe uit sprint 9 maar Mobile first valt daar ook onder. Toegepast in sprint 7-8-9
 
 ### [Filteren en Sorteren](https://github.com/Jason2426/the-web-is-for-everyone-interactive-functionality/blob/ab5097dd037427cf597fa2250271a1509256f8a5/server.js#L30-L33)
 > Voorbeeld principe Filteren en Sorteren uit sprint 7. Toegepast in sprint 7-8-9
