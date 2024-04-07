@@ -32,3 +32,5 @@
 ## [CodePen PE](https://codepen.io/tag/progressive-enhancement)
 
 ## [Dev Chrome Minify CSS](https://developer.chrome.com/docs/lighthouse/performance/unminified-css/?utm_source=lighthouse&utm_medium=devtools)
+
+## [WP JSON FILTER on PAGES](https://developer.wordpress.org/rest-api/reference/pages/)
