@@ -59,4 +59,10 @@ Ik kan formulier data die is ge-POST door middel van een PATCH HTTP_REQUEST opsl
 
 ***
 
+# Uitleg in eigen woorden 
+
+### Wat is Node en waarvoor word het gebruikt?
+
+Node.js is een omgeving die het mogelijk maakt om JavaScript code buiten de webbrowser uit te voeren, dus op servers. Node.js wordt dus gebruikt voor het maken van kleine en snelle netwerkapplicaties.
+
 
