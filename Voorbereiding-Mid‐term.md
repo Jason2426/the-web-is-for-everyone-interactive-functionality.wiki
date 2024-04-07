@@ -21,7 +21,7 @@ Luisteren, doorvragen en serieus nemen. Een voorbeeld hiervan zijn is de sprint 
 
 ## **2.3.3**
 
-Het documenteren op professionele wijze en het bijhouden van voortgang laat ik zien door mijn wiki zo overzichtelijk en leesbaar mogelijk te maken voor andere lezers. Ook door de stappen die ik heb ondernomen zo goed mogelijk te omschrijven houd ik hier rekening mee en ook de voortgang. Wiki en ReadMe op orde hebben voor sprint reviews.
+Het documenteren op professionele wijze en het bijhouden van voortgang laat ik zien door mijn wiki zo overzichtelijk en leesbaar mogelijk te maken voor andere lezers. Ook door de stappen die ik heb ondernomen zo goed mogelijk te omschrijven houd ik hier rekening mee en dit geldt ook  bij de voortgang. Wiki en ReadMe op orde hebben voor sprint reviews.
 
 ## **2.4.1**
 
