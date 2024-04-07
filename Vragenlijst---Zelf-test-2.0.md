@@ -56,3 +56,7 @@ Ik kan met een formulier data naar de server POST-en en gebruiken bij het render
 Ik kan formulier data die is ge-POST opslaan in een array op de server en gebruiken bij het renderen van een pagina ✔️ 
 
 Ik kan formulier data die is ge-POST door middel van een PATCH HTTP_REQUEST opslaan in de REST API 👀 
+
+***
+
+
