@@ -9,7 +9,7 @@ Ik laat zien dat ik aangeboden principes en conventies combineer in mijn wiki's 
 
 ## **2.1.3**
 
-Ik laat zien dat ik in beginnende maten rekening houd met de belangen van de eindgebruiker door verschillende principes en conventies toe te passen tijdens mijn projecten, goede voorbeelden zijn het UI principe waardoor ik tijdens het ontwerp rekening houd met feedback voor de eindgebruiker of het toepassen van PE, heb ik gedaan door mobile first te werken en de @Supports rule te gebruiken. Dit zijn twee voorbeelden met principes uit sprint 9 maar ik pas nog veel meer andere principes toe voor de belangen van de eindgebruiker door bijvoorbeeld tests uit te voeren voor de toegankelijkheid en performance. Na de tests gelijk verbeterde code bedenken en implementeren. 
+Ik laat zien dat ik in beginnende maten rekening houd met de belangen van de eindgebruiker door verschillende principes en conventies toe te passen tijdens mijn projecten, goede voorbeelden zijn het UI STATES principe waardoor ik tijdens het ontwerp rekening houd met feedback voor de eindgebruiker of het toepassen van PE, heb ik gedaan door mobile first te werken en de @Supports rule te gebruiken. Dit zijn twee voorbeelden met principes uit sprint 9 maar ik pas nog veel meer andere principes toe voor de belangen van de eindgebruiker door bijvoorbeeld tests uit te voeren voor de toegankelijkheid en performance. Na de tests gelijk verbeterde code bedenken en implementeren. 
 
 ## **2.2.3**
 
