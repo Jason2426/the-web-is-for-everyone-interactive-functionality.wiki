@@ -31,7 +31,7 @@ Ik kan uitleggen waarom de instelling express.urlencoded toegevoegd moet worden 
 
 Ik kan uitleggen wat EJS doet en waarom het nodig is om met Express.js een website te maken ✅ 
 
-Ik weet hoe ik data naar EJS verstuur om dit te gebruiken bij het renderen van een pagina ✔️ 
+Ik weet hoe ik data naar EJS verstuur om dit te gebruiken bij het renderen van een pagina ✅ 
 
 Ik heb een nieuwe route gemaakt en nieuwe data meegegeven aan een EJS file ✅ 
 
@@ -87,3 +87,5 @@ Als je een functie schrijft om gegevens te laden in een Express.js-route, zou je
 ### Wat EJS is en waarom het nodig is
 
 EJS is een handige tool voor het maken van dynamische webpagina's in combinatie met Express.js, waardoor het gemakkelijker wordt om gegevens vanuit je server naar je website te sturen en de inhoud dynamisch te genereren op basis van de gebruikersinteractie of andere gebeurtenissen.
+
+
