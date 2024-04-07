@@ -39,8 +39,10 @@ Dit spreekt voor zich denk ik...
 
 ## **2.5.1**
 
-Volgen van aangeboden internationale ontwikkelingen, ik heb een in de drie sprints geen We Love Web bijgewoond omdat ik van de We Love Web met Fenna in sprint 6 al veel heb geleerd over hoe je gemakkelijk rekening kunt houden met de toegankelijkheid door verschillende tests uit te voeren
+Volgen van aangeboden internationale ontwikkelingen, ik heb een in de drie sprints geen We Love Web bijgewoond omdat ik van de We Love Web met Fenna in sprint 6 al veel heb geleerd over hoe je gemakkelijk rekening kunt houden met de toegankelijkheid door verschillende tests uit te voeren en dit heb ik kunnen toepassen in deze drie sprints. 
 
 ## **2.5.2**
+
+Aangeboden en zelf gevonden materie eigen maken bij leertaken, ik heb voor deze drie sprints altijd een pagina bijgehouden met aangeboden en zelf ondervonden links en bronnen bijgehouden. De bronnen zijn ook allemaal van betrouwbare sites zoals MDN of Directus. Binnen de squad hebben we in teams een paar bronnen met elkaar gedeeld zoals de JSON path finder en handige WP json documentatie. 
 
 ## **2.5.3**
