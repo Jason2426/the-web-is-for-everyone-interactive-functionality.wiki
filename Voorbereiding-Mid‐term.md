@@ -1,6 +1,6 @@
 ## **2.1.1**
 
-Voor de projecten in semester 2 heb ik geprobeerd om verschillende fases uit de DLC toe te passen in verschillende volgordes om mijn gewenste eindresultaat te behalen en dit heb ik vanaf sprint 8 goed weten te documenteren in mijn Wiki's. 
+Voor de projecten in semester 2 heb ik geprobeerd om verschillende fases uit de DLC toe te passen in verschillende volgordes om mijn gewenste eindresultaat te behalen en dit heb ik vanaf sprint 8 goed weten te documenteren in mijn Wiki's door mijn oude manier van documenteren los te laten. 
 
 ## **2.1.2**
 
