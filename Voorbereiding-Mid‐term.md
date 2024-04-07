@@ -47,4 +47,4 @@ Aangeboden en zelf gevonden materie eigen maken bij leertaken, ik heb voor deze 
 
 ## **2.5.3**
 
-
+Eigen capaciteiten en beperkingen herkennen en vergelijken met het vermogen van andere team of squadleden. Door het invullen van het TeamCanvas bord met teamleden laat ik zien dat ik bewust ben van mijn capaciteiten, strengths en weaknesses. Daarnaast heb ik in sprint 9 voor elke week een Reflection en review geschreven. Door dus kritisch naar mijn eigen werk te kijken, toon ik dat ik open sta voor zelfverbetering. 
