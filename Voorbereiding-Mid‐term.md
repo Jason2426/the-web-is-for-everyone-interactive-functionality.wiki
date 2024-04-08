@@ -29,7 +29,7 @@ Vraag analyseren, knelpunten signaleren en aangeboden oplossingsrichting volgen 
 
 ## **2.4.2**
 
-Schetsen om gedachten en processen te verkennen en abstracte begrippen over te brengen hebben ik tijdens verschillende ontwerpfases gedaan grotendeels om gedachten te verkennen. Met de squadleader van RedPers 'Justus' hebben we een Wireflow schets gemaakt voor de gekozen userstory waar abstracte begrippen over de server duidelijker worden gemaakt. 
+Schetsen om gedachten en processen te verkennen en abstracte begrippen over te brengen heb ik tijdens verschillende ontwerpfases gedaan grotendeels om gedachten te verkennen. Met de squadleader van RedPers 'Justus' hebben we een Wireflow schets gemaakt voor de gekozen userstory waar abstracte begrippen over de server duidelijker worden gemaakt. 
 
 Breakdownschetsen voor het ontwerp van paginas voor de website, UI state voor interactie schetsen en UI component schetsen ook.
 
