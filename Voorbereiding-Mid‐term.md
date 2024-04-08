@@ -4,7 +4,7 @@ Voor de projecten in semester 2 heb ik geprobeerd om verschillende fases uit de 
 
 ## **2.1.2**
 
-Ik laat zien dat ik aangeboden principes en conventies combineer in mijn wiki's en hiervoor heb ik ook een pagina gemaakt in mijn wiki : Het combineren van aangeboden principes en conventies.
+Ik laat zien dat ik aangeboden principes en conventies combineer in mijn wiki's en hiervoor heb ik ook een pagina gemaakt  : Het combineren van aangeboden principes en conventies.
 
 
 ## **2.1.3**
