@@ -25,7 +25,7 @@ Het documenteren op professionele wijze en het bijhouden van voortgang laat ik z
 
 ## **2.4.1**
 
-Vraag analyseren, knelpunten signaleren en aangeboden oplossingsrichting volgen heb ik laten zien door de vraag van de opdrachtgevers te analyseren en de knelpunten te signaleren na de sprint review. Door een debriefing geschreven te hebben laat je zien dat je de vraag hebt geanalyseerd, de knelpunten weet en dat je een oplossingsrichting voorstelt. 
+Vraag analyseren, knelpunten signaleren en aangeboden oplossingsrichting volgen heb ik laten zien door de vraag van de opdrachtgevers te analyseren en de knelpunten te signaleren na de sprint review. Door een debriefing geschreven te hebben laat je zien dat je de vraag hebt geanalyseerd, de knelpunten weet en dat je een oplossingsrichting voorstelt en gaat volgen. 
 
 ## **2.4.2**
 
