@@ -39,7 +39,7 @@ Dit spreekt voor zich denk ik...
 
 ## **2.5.1**
 
-Volgen van aangeboden internationale ontwikkelingen, ik heb een in de drie sprints geen We Love Web bijgewoond omdat ik van de We Love Web met Fenna in sprint 6 al veel heb geleerd over hoe je gemakkelijk rekening kunt houden met de toegankelijkheid door verschillende tests uit te voeren en dit heb ik kunnen toepassen in deze drie sprints. 
+Volgen van aangeboden internationale ontwikkelingen, ik heb in de drie sprints geen We Love Web bijgewoond omdat ik van de We Love Web met Fenna in sprint 6 al veel heb geleerd over hoe je gemakkelijk rekening kunt houden met de toegankelijkheid door verschillende tests uit te voeren en dit heb ik kunnen toepassen in deze drie sprints. Verder ondervind en gebruik ik betrouwbare bronnen en documentatie over code. 
 
 ## **2.5.2**
 
