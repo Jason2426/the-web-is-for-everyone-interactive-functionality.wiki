@@ -59,7 +59,7 @@ Ik kan formulier data die is ge-POST door middel van een PATCH HTTP_REQUEST opsl
 
 ***
 
-# Uitleg in eigen woorden 
+# Uitleg
 
 ### Wat is Node en waarvoor word het gebruikt?
 
