@@ -17,7 +17,7 @@ Het identificeren van diversiteit binnen teams heb ik gedaan door het TeamCanvas
 
 ## **2.3.1**
 
-Luisteren, doorvragen en serieus nemen. Een voorbeeld hiervan zijn is de sprint planning en sprint review met de opdrachtgever. Tijdens deze twee momenten is er naar elkaar geluisterd en ook veel doorgevraagd is maar dit is niet altijd gedocumenteerd.
+Luisteren, doorvragen en serieus nemen. Een voorbeeld hiervan is de sprint planning en sprint review met de opdrachtgever. Tijdens deze twee momenten is er naar elkaar geluisterd en ook veel doorgevraagd maar dit is niet gedocumenteerd. Het schrijven van een goede debriefing is een bevestiging van het luisteren, doorvragen en serieus nemen van de opdrachtgever.
 
 ## **2.3.3**
 
