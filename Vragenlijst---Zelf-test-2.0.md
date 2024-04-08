@@ -82,7 +82,7 @@ Als je een functie schrijft om gegevens te laden in een Express route, zou je he
 
 ### Express.urlencoded
 
-`express.urlencoded()` is een middleware-functie in Express die wordt gebruikt om URL-gecodeerde gegevens van POST-verzoeken te verwerken. Het zorgt ervoor dat gegevens die zijn ingediend via HTML-formulieren beschikbaar zijn in het `request.body` object van Express routehandlers. Hierdoor kun je eenvoudig gegevens van formulieren verwerken in je Express applicatie.
+`express.urlencoded()` is een middleware-functie in Express die wordt gebruikt om URL gecodeerde gegevens van POST-verzoeken te verwerken. Het zorgt ervoor dat gegevens die zijn ingediend via HTML-formulieren beschikbaar zijn in het `request.body` object van Express routehandlers. Hierdoor kun je eenvoudig gegevens van formulieren verwerken in je Express applicatie.
 
 ### Wat EJS is en waarom het nodig is
 
