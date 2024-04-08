@@ -51,9 +51,9 @@ Ik weet wat .then doet in de functie voor het laden van data ✔️
 
 Ik weet wat het doel is van een try/catch block en kan het gebruiken bij het parsen van JSON ✅ 
 
-Ik kan met een formulier data naar de server POST-en en gebruiken bij het renderen van een pagina ✔️ 
+Ik kan met een formulier data naar de server POST-en en gebruiken bij het renderen van een pagina 👀 
 
-Ik kan formulier data die is ge-POST opslaan in een array op de server en gebruiken bij het renderen van een pagina ✔️ 
+Ik kan formulier data die is ge-POST opslaan in een array op de server en gebruiken bij het renderen van een pagina 👀 
 
 Ik kan formulier data die is ge-POST door middel van een PATCH HTTP_REQUEST opslaan in de REST API 👀 
 
