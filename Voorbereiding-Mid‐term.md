@@ -43,8 +43,8 @@ Volgen van aangeboden internationale ontwikkelingen, ik heb in de drie sprints g
 
 ## **2.5.2**
 
-Aangeboden en zelf gevonden materie eigen maken bij leertaken, ik heb voor deze drie sprints altijd een pagina bijgehouden met aangeboden en zelf ondervonden links en bronnen bijgehouden die ik heb gebruikt tijdens het maken van de leertaken. De bronnen zijn ook allemaal van betrouwbare sites zoals MDN of Directus. Binnen de squad hebben we in teams een paar bronnen met elkaar gedeeld zoals de JSON path finder website en handige WP json documentatie voor bijvoorbeeld filteren en sorteren. 
+Aangeboden en zelf gevonden materie eigen maken bij leertaken, ik heb voor deze drie sprints altijd een pagina bijgehouden met aangeboden en zelf ondervonden links en bronnen bijgehouden die ik heb gebruikt tijdens het maken van de leertaken. De bronnen zijn ook allemaal van betrouwbare sites zoals MDN of Directus. Binnen de squad hebben we via teams een paar bronnen met elkaar gedeeld zoals de JSON path finder website en handige WP json documentatie voor bijvoorbeeld filteren en sorteren. 
 
 ## **2.5.3**
 
-Eigen capaciteiten en beperkingen herkennen en vergelijken met het vermogen van andere team of squadleden. Door het invullen van het TeamCanvas bord met teamleden laat ik zien dat ik bewust ben van mijn capaciteiten, strengths en weaknesses. Daarnaast heb ik in sprint 9 voor elke week een Reflection en review geschreven. Door dus kritisch naar mijn eigen werk te kijken, toon ik dat ik open sta voor zelfverbetering. 
+Eigen capaciteiten en beperkingen herkennen en vergelijken met het vermogen van andere team of squadleden. Door het invullen van het TeamCanvas bord met teamleden laat ik zien dat ik bewust ben van mijn capaciteiten, strengths, weaknesses en dat we dit kunnen vergelijken. Daarnaast heb ik in sprint 9 voor elke week een Reflection en review geschreven. Door dus kritisch naar mijn eigen werk en process te kijken, toon ik dat ik open sta voor zelfverbetering. 
