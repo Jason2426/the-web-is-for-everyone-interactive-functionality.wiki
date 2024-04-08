@@ -7,7 +7,7 @@
 
 ***
 
-Ik kan uitleggen wat Node.js is en waarvoor het gebruikt wordt ✅ 
+Ik kan uitleggen wat Node is en waarvoor het gebruikt wordt ✅ 
 
 Ik weet wat het doel van package.json is en heb hier aanpassingen ingemaakt ✅ 
 
@@ -63,7 +63,7 @@ Ik kan formulier data die is ge-POST door middel van een PATCH HTTP_REQUEST opsl
 
 ### Wat is Node en waarvoor word het gebruikt?
 
-Node.js is een omgeving die het mogelijk maakt om JavaScript code buiten de webbrowser uit te voeren, dus op servers. Node.js wordt dus gebruikt voor het maken van kleine en snelle netwerkapplicaties.
+Node is een omgeving die het mogelijk maakt om JavaScript code buiten de webbrowser uit te voeren, dus op servers. Node wordt dus gebruikt voor het maken van kleine en snelle netwerkapplicaties.
 
 ### Package.json
 
@@ -78,14 +78,14 @@ Denk bijvoorbeeld aan routing.
 
 ### Request en Response 
 
-Als je een functie schrijft om gegevens te laden in een Express.js-route, zou je het request object kunnen gebruiken om informatie over het verzoek te lezen, zoals queryparameters om te bepalen welke gegevens moeten worden geladen. Vervolgens kun je het response object gebruiken om de geladen gegevens terug te sturen naar de client als een reactie op het verzoek.
+Als je een functie schrijft om gegevens te laden in een Express route, zou je het request object kunnen gebruiken om informatie over het verzoek te lezen,om te bepalen welke gegevens moeten worden geladen. Vervolgens kun je het response object gebruiken om de geladen gegevens terug te sturen naar de client als een reactie op het verzoek.
 
 ### Express.urlencoded
 
-`express.urlencoded()` is een middleware-functie in Express.js die wordt gebruikt om URL-gecodeerde gegevens van POST-verzoeken te verwerken. Het zorgt ervoor dat gegevens die zijn ingediend via HTML-formulieren beschikbaar zijn in het `request.body` object van Express.js-routehandlers. Hierdoor kun je eenvoudig gegevens van formulieren verwerken in je Express.js-applicatie.
+`express.urlencoded()` is een middleware-functie in Express die wordt gebruikt om URL-gecodeerde gegevens van POST-verzoeken te verwerken. Het zorgt ervoor dat gegevens die zijn ingediend via HTML-formulieren beschikbaar zijn in het `request.body` object van Express routehandlers. Hierdoor kun je eenvoudig gegevens van formulieren verwerken in je Express applicatie.
 
 ### Wat EJS is en waarom het nodig is
 
-EJS is een handige tool voor het maken van dynamische webpagina's in combinatie met Express.js, waardoor het gemakkelijker wordt om gegevens vanuit je server naar je website te sturen en de inhoud dynamisch te genereren op basis van de gebruikersinteractie of andere gebeurtenissen.
+EJS is een handige tool voor het maken van dynamische webpagina's in combinatie met Express, waardoor het gemakkelijker wordt om gegevens vanuit je server naar je website te sturen en de inhoud dynamisch te genereren op basis van de gebruikersinteractie of andere gebeurtenissen.
 
 
