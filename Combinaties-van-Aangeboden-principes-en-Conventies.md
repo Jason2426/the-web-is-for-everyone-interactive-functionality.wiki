@@ -45,8 +45,6 @@ Dit zijn de aangeboden principes en conventies uit **sprint 7, 8 en 9** die ik h
 
 ## Sprint 9 
 
-* Progressive Enhancement
-
 * Filteren en Sorteren
 
 * Server rendering en Templating
